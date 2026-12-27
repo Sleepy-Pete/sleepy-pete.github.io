@@ -1,0 +1,509 @@
+// ============================================
+// Showcase: the homepage layout (`cssclasses: [showcase]` in the frontmatter)
+// ============================================
+// Large pictures of the work first, short text second. Sizes and spacing follow
+// apple.com; the feature panel and the wall of work follow echeng.com.
+
+// --- Page frame: one wide column, with the side panels waiting at the screen edges ---
+// The panels keep their hover-to-reveal behaviour. They lie under the page, so
+// the pointer reaches them in the margin, and they come to the front on hover.
+// With the panels switched on (reader mode off), the normal grid returns.
+@media (min-width: 800px) {
+  :root[reader-mode="on"] body:has(article.showcase) .page {
+    max-width: none;
+
+    > #quartz-body {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas: "grid-header" "grid-center" "grid-sidebar-right" "grid-footer";
+
+      > .center,
+      > footer {
+        width: 100%;
+        max-width: min(1120px, calc(100vw - 6rem));
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      > .center {
+        position: relative;
+        z-index: 1;
+      }
+
+      > .sidebar.left {
+        position: fixed;
+        top: 3.5rem;
+        left: 0;
+        width: 340px;
+        height: calc(100vh - 3.5rem);
+        overflow-y: auto;
+        z-index: 0;
+        background: var(--light);
+        border-right: 1px solid var(--lightgray);
+
+        &:hover {
+          z-index: 6;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1200px) {
+  :root[reader-mode="on"] body:has(article.showcase) .page > #quartz-body {
+    grid-template-areas: "grid-header" "grid-center" "grid-footer";
+
+    > .sidebar.right {
+      position: fixed;
+      top: 3.5rem;
+      right: 0;
+      width: 340px;
+      height: calc(100vh - 3.5rem);
+      overflow-y: auto;
+      z-index: 0;
+      background: var(--light);
+      border-left: 1px solid var(--lightgray);
+
+      &:hover {
+        z-index: 6;
+      }
+    }
+  }
+}
+
+body:has(article.showcase) {
+  // The article is a size container, so its column needs a width of its own
+  .center {
+    width: 100%;
+  }
+
+  // Link previews would cover the pictures
+  .popover,
+  .breadcrumb-container,
+  .article-title,
+  .center > hr {
+    display: none;
+  }
+}
+
+// The list of latest entries under the article follows the same headings
+body:has(article.showcase) .blog[data-view="latest"] {
+  margin-top: clamp(3.5rem, 7vw, 6rem);
+
+  .blog-head h2 {
+    font-size: clamp(1.75rem, 1.3rem + 1.7vw, 2.5rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  .blog-head a {
+    font-size: 1.0625rem;
+    font-weight: 400;
+  }
+}
+
+article.showcase {
+  container-type: inline-size;
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+
+  // Section headings: 28px on a phone, 40px on a desktop
+  h2 {
+    font-size: clamp(1.75rem, 1.3rem + 1.9cqi, 2.5rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  section {
+    margin-top: clamp(3.5rem, 8cqi, 6rem);
+  }
+
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1.5rem;
+    margin-bottom: 1.5rem;
+
+    a {
+      font-size: 1.0625rem;
+      font-weight: 400;
+    }
+  }
+
+  img {
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .external-icon {
+    display: none;
+  }
+
+  // --- Name and role ---
+  .intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+    align-items: end;
+    gap: 1rem 3rem;
+    margin: 0.5rem 0 1.75rem;
+
+    h1 {
+      font-size: clamp(2.5rem, 1.6rem + 3.6cqi, 4rem);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.05;
+    }
+  }
+
+  .role {
+    margin-top: 0.25rem;
+    font-size: clamp(1.1875rem, 1rem + 1cqi, 1.625rem);
+    line-height: 1.25;
+    color: var(--gray);
+  }
+
+  .intro-text {
+    font-size: 1.0625rem;
+    line-height: 1.5;
+    color: var(--darkgray);
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.875rem;
+  }
+
+  // --- Feature: one large picture with an information panel beside it ---
+  .feature {
+    display: grid;
+    grid-template-columns: minmax(0, 2.1fr) minmax(17rem, 1fr);
+    border-radius: 28px;
+    overflow: hidden;
+    background: #111113;
+    color: #f5f5f7;
+
+    > a {
+      display: block;
+      min-width: 0;
+      background: none;
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    h2 {
+      color: inherit;
+      font-size: clamp(1.75rem, 1.2rem + 1.5cqi, 2.25rem);
+    }
+  }
+
+  .feature-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.875rem;
+    padding: 2rem;
+
+    p {
+      font-size: 1.0625rem;
+      line-height: 1.47;
+      color: #d2d2d7;
+    }
+
+    .kicker {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #ffd60a;
+    }
+
+    .quiet {
+      font-size: 0.875rem;
+      color: #a1a1a6;
+    }
+  }
+
+  // --- Wall of work: the picture is the card ---
+  .tiles {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  a.tile {
+    position: relative;
+    grid-column: span 2;
+    display: flex;
+    align-items: flex-end;
+    aspect-ratio: 4 / 3;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #1d1d1f;
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+    isolation: isolate;
+
+    &.wide {
+      grid-column: span 4;
+      aspect-ratio: auto;
+    }
+
+    &.half {
+      grid-column: span 3;
+      aspect-ratio: 16 / 9;
+    }
+
+    &.tall {
+      aspect-ratio: 4 / 5;
+    }
+
+    img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.86),
+        rgba(0, 0, 0, 0.6) 26%,
+        transparent 62%
+      );
+    }
+
+    &:hover {
+      opacity: 1;
+    }
+
+    &:hover img {
+      transform: scale(1.03);
+    }
+
+    // For a pale picture: dark text in the sky, and no shade over the picture
+    &.pale {
+      align-items: flex-start;
+
+      &::after {
+        display: none;
+      }
+
+      .tile-text strong,
+      .tile-text span {
+        color: #1d1d1f;
+      }
+    }
+  }
+
+  .tile-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 1.25rem 1.375rem;
+
+    span {
+      font-size: 0.875rem;
+      line-height: 1.4;
+      color: #f5f5f7;
+    }
+
+    strong {
+      font-size: 1.3125rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+      color: #fff;
+    }
+  }
+
+  .wide .tile-text strong {
+    font-size: clamp(1.3125rem, 1rem + 1.5cqi, 2rem);
+  }
+
+  // --- Row of episodes that scrolls sideways ---
+  .strip {
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0 0 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: var(--lightgray) transparent;
+
+    > a {
+      flex: 0 0 min(300px, 74cqi);
+      scroll-snap-align: start;
+      background: none;
+      color: var(--dark);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 18px;
+      margin-bottom: 0.625rem;
+    }
+  }
+
+  // --- Recognition: the festival is the headline ---
+  .awards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr));
+    gap: 0 1.75rem;
+
+    a {
+      display: block;
+      padding: 1rem 0 1.25rem;
+      border-top: 1px solid var(--lightgray);
+      background: none;
+      color: var(--dark);
+      font-weight: 400;
+      text-decoration: none;
+    }
+
+    strong {
+      display: block;
+      font-size: 1.3125rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+    }
+
+    a:hover strong {
+      color: var(--secondary);
+    }
+
+    span {
+      display: block;
+      margin-top: 0.25rem;
+      font-size: 0.875rem;
+      line-height: 1.43;
+      color: var(--gray);
+    }
+  }
+
+  // --- About ---
+  .about {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    align-items: center;
+    gap: 2.5rem;
+
+    > img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      object-position: 60% 30%;
+      border-radius: 28px;
+    }
+
+    p {
+      margin-top: 0.75rem;
+      max-width: 40rem;
+      font-size: 1.1875rem;
+      line-height: 1.45;
+      color: var(--darkgray);
+    }
+
+    .section-head {
+      margin-bottom: 0;
+    }
+
+    .address {
+      color: var(--dark);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+  }
+
+  // --- Narrow column: a phone, or the page with the side panels switched on ---
+  @container (max-width: 760px) {
+    .intro,
+    .feature {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .feature-text {
+      padding: 1.5rem;
+    }
+
+    .tiles {
+      gap: 0.875rem;
+    }
+
+    a.tile {
+      grid-column: span 3;
+
+      &.wide,
+      &.half,
+      &.tall {
+        grid-column: 1 / -1;
+        aspect-ratio: 16 / 10;
+      }
+    }
+
+    .about {
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 1.25rem;
+      align-items: start;
+
+      > img {
+        width: 96px;
+        height: 96px;
+        border-radius: 20px;
+      }
+
+      p {
+        font-size: 1.0625rem;
+      }
+    }
+  }
+
+  @container (max-width: 520px) {
+    .feature {
+      border-radius: 20px;
+    }
+
+    a.tile {
+      grid-column: 1 / -1;
+      aspect-ratio: 16 / 10;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  article.showcase a.tile img {
+    transition: none;
+  }
+}

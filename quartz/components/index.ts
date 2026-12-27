@@ -27,6 +27,8 @@ import ProfilePhoto from "./ProfilePhoto"
 import Navigation from "./Navigation"
 import FeaturedCarousel from "./FeaturedCarousel"
 import LiteYouTube from "./LiteYouTube"
+import Lightbox from "./Lightbox"
+import Blog from "./Blog"
 
 export {
   ArticleTitle,
@@ -58,4 +60,6 @@ export {
   Navigation,
   FeaturedCarousel,
   LiteYouTube,
+  Lightbox,
+  Blog,
 }

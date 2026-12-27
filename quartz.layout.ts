@@ -32,7 +32,16 @@ const explorerSortFn = (a: FileTrieNode, b: FileTrieNode) => {
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [Component.Navigation()],
-  afterBody: [Component.LiteYouTube()],
+  afterBody: [
+    // Hashtags close the page. Folder and tag listings do not show them.
+    Component.ConditionalRender({
+      component: Component.TagList(),
+      condition: (page) => !/(^|\/)index$|^tags\//.test(page.fileData.slug ?? ""),
+    }),
+    Component.LiteYouTube(),
+    Component.Lightbox(),
+    Component.Blog(),
+  ],
   footer: Component.Footer({
     links: {
       Résumé: "/static/Ariet_Peter_Producer_Resume_2026.pdf",
@@ -40,7 +49,6 @@ export const sharedPageComponents: SharedLayout = {
       X: "https://x.com/peterariet",
       IMDb: "https://www.imdb.com/name/nm13083922/",
       Instagram: "https://www.instagram.com/peterariet/",
-      Email: "mailto:pjpariet@gmail.com",
     },
   }),
 }
@@ -48,18 +56,21 @@ export const sharedPageComponents: SharedLayout = {
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
-    // The homepage carries its own hero (name, role, photo) in content/index.md,
+    // The homepage carries its own name and role in content/index.md,
     // so the generic breadcrumbs and article title are skipped there.
     Component.ConditionalRender({
-      component: Component.Breadcrumbs(),
+      component: Component.Breadcrumbs({ showCurrentPage: false }),
       condition: (page) => page.fileData.slug !== "index",
     }),
     Component.ConditionalRender({
       component: Component.ArticleTitle(),
       condition: (page) => page.fileData.slug !== "index",
     }),
-    Component.ContentMeta({ showReadingTime: false }),
-    Component.TagList(),
+    // Project pages give their dates in the facts list
+    Component.ConditionalRender({
+      component: Component.ContentMeta({ showReadingTime: false }),
+      condition: (page) => !page.fileData.slug?.startsWith("Productions/"),
+    }),
   ],
   left: [
     Component.PageTitle(),
@@ -89,7 +100,11 @@ export const defaultContentPageLayout: PageLayout = {
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
+  beforeBody: [
+    Component.Breadcrumbs({ showCurrentPage: false }),
+    Component.ArticleTitle(),
+    Component.ContentMeta(),
+  ],
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),

@@ -19,6 +19,7 @@ const defaultOptions: NavigationOptions = {
   links: [
     { text: "Home", link: "/" },
     { text: "Productions", link: "/Productions/", folderPath: "Productions" },
+    { text: "Blog", link: "/blog/", folderPath: "blog" },
     { text: "Recognitions", link: "/Recognitions/", folderPath: "Recognitions" },
     { text: "Publications", link: "/publications/", folderPath: "publications" },
     { text: "About", link: "/about" },
@@ -56,7 +57,7 @@ export default ((userOpts?: Partial<NavigationOptions>) => {
     justify-content: center;
     align-items: center;
     gap: 0.25rem;
-    padding: 0.375rem 0;
+    padding: 0;
     flex-wrap: wrap;
   }
 
@@ -65,8 +66,9 @@ export default ((userOpts?: Partial<NavigationOptions>) => {
     font-weight: 500;
     font-size: 0.9375rem;
     text-decoration: none;
-    min-height: 40px;
-    padding: 0.5rem 0.875rem;
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0 0.875rem;
     border-radius: 8px;
     transition: color 0.3s ease, background-color 0.3s ease;
     position: relative;
@@ -117,10 +119,15 @@ export default ((userOpts?: Partial<NavigationOptions>) => {
       max-width: 100%;
     }
 
+    /* The site name under the menu already leads home, and six links do not fit */
+    .navigation .nav-link[href="/"] {
+      display: none;
+    }
+
     .navigation .nav-link {
       padding: 0.45rem 0.1rem;
       font-size: clamp(0.7rem, 3.3vw, 0.8125rem);
-      min-height: 38px;
+      min-height: 44px;
       white-space: nowrap;
     }
   }
