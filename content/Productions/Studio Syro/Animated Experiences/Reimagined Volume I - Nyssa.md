@@ -12,19 +12,20 @@ tags:
 date: 2023-03-03
 ---
 
-**VR Animated Short Film** | 15 minutes | 2023
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/EOaCbYZlrrU" title="Reimagined Volume I: Nyssa | Meta Quest" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-<div class="at-a-glance">
-  <div><strong>Role</strong><span>Lead Producer, Studio Syro</span></div>
-  <div><strong>Production</strong><span>Very Cavaliere Productions x Studio Syro, in partnership with Meta</span></div>
-  <div><strong>Runtime</strong><span>15 minutes</span></div>
-  <div><strong>Release</strong><span>March 2023, Meta Quest TV</span></div>
-  <div><strong>Recognition</strong><span>79th Venice Film Festival 2022, SIGGRAPH 2023 VR Theater</span></div>
+<div class="lead-info">
+  <div class="lead-name"><strong>VR animated short film</strong><span>Studio Syro x Very Cavaliere Productions</span><span>2023</span></div>
+  <div class="lead-links"><a href="https://www.meta.com/experiences/5858539467520657/">Watch on Meta Quest TV</a><a href="https://www.meta.com/blog/reimagined-vr-nyssa-quill-smoothstep-film-free/">Read the announcement on the Meta blog</a><a href="https://studiosyro.com">Studio Syro website</a></div>
 </div>
 
-## Trailer
-
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/EOaCbYZlrrU" title="Reimagined Volume I: Nyssa | Meta Quest" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<div class="at-a-glance">
+  <div><strong>Role</strong><span>Lead Producer at Studio Syro</span></div>
+  <div><strong>Production</strong><span>Very Cavaliere Productions x Studio Syro, in partnership with Meta</span></div>
+  <div><strong>Medium</strong><span>15-minute VR animation painted by hand in Quill</span></div>
+  <div><strong>Release</strong><span>3 March 2023 on Meta Quest TV</span></div>
+  <div><strong>Recognition</strong><span>79th Venice Film Festival 2022, SIGGRAPH 2023 VR Theater, and FIVARS 2022</span></div>
+</div>
 
 ## Overview
 
@@ -38,33 +39,6 @@ Inspired by the Brothers Grimm folktale, the story follows Nyssa, a precocious y
 
 Can Nyssa learn the meaning of fear and intuition in time to save her village before Teemencaag breaches the magical walls and destroys everything she loves?
 
-## Project Details
-
-- **Runtime**: 15 minutes
-- **Medium**: VR Animation
-- **Tool**: Quill (VR painting and animation)
-- **Platform**: Meta Quest TV
-- **Release Date**: March 3, 2023
-- **Production**: Very Cavaliere Productions in partnership with Meta
-- **Studio**: Studio Syro
-
-## Creative Team
-
-- **Julie Cavaliere** - Writer, Director, Producer
-- **Michaela Ternasky-Holland** - Co-Creator
-- **Peter Ariet** - Lead Producer, Studio Syro
-- **Production Company**: Very Cavaliere Productions
-
-## About the Director
-
-Julie Cavaliere is an award-winning writer, actor, director, and producer based in New York City. She began her career working for Scott Rudin Productions, and later served as head of development for the boutique production company, M.E.G.A.Films. After years of honing her skills in several areas of the entertainment industry, she launched her own production company, Very Cavaliere Productions, which is dedicated to telling stories centered around the human experience from unique, often overlooked points of view.
-
-## Recognition & Awards
-
-- **79th Venice International Film Festival** - Official Selection (Immersive Media)
-- **ACM SIGGRAPH 2023** - VR Theater Official Selection
-- **FIVARS Fall 2022** - Official Selection (Festival of International Virtual & Augmented Reality Stories)
-
 ## Themes
 
 **Reimagined Volume I: Nyssa** explores universal themes of:
@@ -73,20 +47,30 @@ Julie Cavaliere is an award-winning writer, actor, director, and producer based 
 - **Friendship**: The bonds that drive us to brave the unknown
 - **Coming of Age**: A young witch's journey from naivety to wisdom
 
-## Artistic Approach
+## Artistic approach
 
 Created entirely in Quill, Meta's VR painting and animation tool, Nyssa showcases the unique storytelling possibilities of hand-painted VR animation. The film's whimsical art style contrasts with darker, more atmospheric sequences as Nyssa ventures deeper into the dark migration, creating a journey that can only be fully experienced in virtual reality.
 
-## Where to Watch
+## Credits
 
-- **Meta Quest TV** - Available for streaming on Meta Quest devices
-- **Festival Screenings** - Check official festival listings for immersive media showcases
+| Credit | Name |
+| --- | --- |
+| Writer, Director, and Producer | Julie Cavaliere |
+| Co-Creator | Michaela Ternasky-Holland |
+| Lead Producer, Studio Syro | Peter Ariet |
+| Production company | Very Cavaliere Productions |
 
-## Links
+## About the director
 
-- [Watch on Meta Quest TV](https://www.meta.com/experiences/5858539467520657/)
-- [Meta Blog Announcement](https://www.meta.com/blog/reimagined-vr-nyssa-quill-smoothstep-film-free/)
-- [Studio Syro](https://studiosyro.com)
+Julie Cavaliere is an award-winning writer, actor, director, and producer based in New York City. She began her career working for Scott Rudin Productions, and later served as head of development for the boutique production company, M.E.G.A.Films. After years of honing her skills in several areas of the entertainment industry, she launched her own production company, Very Cavaliere Productions, which is dedicated to telling stories centered around the human experience from unique, often overlooked points of view.
+
+## Recognition
+
+| Festival or award | Year | Result |
+| --- | --- | --- |
+| [[Recognitions/79th Venice International Film Festival\|79th Venice International Film Festival]] | 2022 | Immersive Media, Official Selection |
+| [[Recognitions/SIGGRAPH 2023\|ACM SIGGRAPH]] | 2023 | VR Theater, Official Selection |
+| FIVARS (Festival of International Virtual & Augmented Reality Stories), Fall | 2022 | Official Selection |
 
 ## Gallery
 
@@ -94,5 +78,4 @@ Created entirely in Quill, Meta's VR painting and animation tool, Nyssa showcase
 
 ---
 
-[[Productions/Studio Syro|← Back to Studio Syro]] | [[index|← Back to Home]]
-
+[[Productions/Studio Syro|← Back to Studio Syro]] | [[index|← Home]]

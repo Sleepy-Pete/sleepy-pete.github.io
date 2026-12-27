@@ -12,31 +12,21 @@ Studio Syro's VR animated projects are hand-painted entirely in Quill, creating 
 
 ## Projects
 
-### The Art of Change
-
-![The Art of Change](/static/images/optimized/artofchange/promoposter.jpg)
-
-**[[Productions/Studio Syro/Animated Experiences/The Art of Change|Explore The Art of Change →]]**
-
-VR animated music experience created in collaboration with DROELOE, bringing music to life through immersive spatial storytelling and hand-painted VR animation.
-
-### Tales From Soda Island
-
-![Tales From Soda Island](/static/images/work/bakery.jpg)
-
-**[[Productions/Studio Syro/Animated Experiences/Tales From Soda Island|Explore Tales From Soda Island →]]**
-
-Our flagship VR animated series created for Meta Quest. A collection of standalone episodes set in the whimsical world of Soda Island, each exploring different themes and characters. Features 7 unique episodes.
-
-### Reimagined Volume I: Nyssa
-
-![Nyssa](/static/images/nyssa/nyssa-hero.jpg)
-
-**[[Productions/Studio Syro/Animated Experiences/Reimagined Volume I - Nyssa|Explore Nyssa →]]**
-
-A 15-minute VR animated short film reimagining the Brothers Grimm folktale. Premiered at the 79th Venice International Film Festival and debuted on Meta Quest TV.
+<div class="card-grid">
+  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island">
+    <img src="/static/images/work/bakery.jpg" alt="Tales From Soda Island" loading="lazy" />
+    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">Tales From Soda Island</span><span class="card-meta">Seven-episode VR animated series made in Quill and sponsored by Meta. 5 million+ views.</span></div>
+  </a>
+  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/The-Art-of-Change">
+    <img src="/static/images/optimized/artofchange/promoposter.jpg" alt="The Art of Change" loading="lazy" />
+    <div class="card-body"><span class="card-kicker">Studio Syro with DROELOE</span><span class="card-title">The Art of Change</span><span class="card-meta">VR album experience. Venice 2024 and SXSW 2025 selections.</span></div>
+  </a>
+  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/Reimagined-Volume-I---Nyssa">
+    <img src="/static/images/nyssa/nyssa-hero.jpg" alt="Reimagined Volume I: Nyssa" loading="lazy" />
+    <div class="card-body"><span class="card-kicker">Studio Syro with Very Cavaliere Productions</span><span class="card-title">Reimagined Volume I: Nyssa</span><span class="card-meta">15-minute VR short film on Meta Quest TV. Venice 2022 and SIGGRAPH 2023 selections.</span></div>
+  </a>
+</div>
 
 ---
 
 [[Productions/Studio Syro|← Back to Studio Syro]] | [[index|← Home]]
-

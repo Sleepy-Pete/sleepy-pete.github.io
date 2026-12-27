@@ -22,7 +22,8 @@ This folder is configured as an Obsidian vault for easy editing of your website.
 3. Choose a template:
    - **Project Template** - For portfolio projects
    - **Video Project Template** - For video/media projects
-   - **Blog Post Template** - For blog posts
+   - **Case Study Template** - For a detailed Blog post about one project
+   - **Blog Post Template** - For a short Blog note
 
 ### Method 2: From Scratch
 1. Right-click in file explorer → "New note"
@@ -35,6 +36,12 @@ This folder is configured as an Obsidian vault for easy editing of your website.
      - tag2
    ---
    ```
+
+## Writing for the Blog
+
+1. Write the draft in `private/blog/`. Git ignores this folder, so the draft stays on this computer.
+2. When it is ready to go out, move the file to `blog/` and delete the line `draft: true`.
+3. The Blog page lists the post by itself. To add a milestone, add an entry under `milestones:` at the top of `blog/index.md`.
 
 ## Adding Images
 

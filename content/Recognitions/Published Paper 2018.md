@@ -7,16 +7,15 @@ tags:
   - computer science
 ---
 
-**Assessing the Effectiveness of Emoticon-Like Scripting in Computer Programming**
+<div class="at-a-glance">
+  <div><strong>Paper</strong><span>Assessing the Effectiveness of Emoticon-Like Scripting in Computer Programming</span></div>
+  <div><strong>Year</strong><span>2018</span></div>
+  <div><strong>Publisher</strong><span>Springer International Publishing</span></div>
+  <div><strong>Series</strong><span>Advances in Human Factors, Software, and Systems Engineering</span></div>
+  <div><strong>DOI</strong><span><a href="https://link.springer.com/chapter/10.1007/978-3-319-60011-6_7">10.1007/978-3-319-60011-6_7</a></span></div>
+</div>
 
-## Publication Details
-
-**Publisher:** Springer International Publishing
-**Series:** Advances in Human Factors, Software, and Systems Engineering
-**Year:** 2018
-**DOI:** 10.1007/978-3-319-60011-6_7
-
-**View on Springer**: [Assessing the Effectiveness of Emoticon-Like Scripting in Computer Programming](https://link.springer.com/chapter/10.1007/978-3-319-60011-6_7)
+- [Read the paper on Springer](https://link.springer.com/chapter/10.1007/978-3-319-60011-6_7)
 
 ## About the Research
 
@@ -29,4 +28,3 @@ Published through Springer International Publishing, one of the world's leading 
 ---
 
 [[Recognitions/index|← Back to Recognitions]] | [[about|← Back to About]] | [[index|← Home]]
-

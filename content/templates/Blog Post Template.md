@@ -1,35 +1,18 @@
 ---
 title: {{title}}
 date: {{date}}
-tags:
-  - blog
-  - 
-draft: false
+kind: Note
+description: "One or two sentences. They show in the Blog list and in the preview of a shared link."
+image: images/optimized/folder/picture.jpg
+draft: true
 ---
 
-# {{title}}
+Start with what happened or what you learned.
 
-## Introduction
+## A heading for each part
 
-Opening paragraph that hooks the reader.
-
-## Main Content
-
-Your main points here.
-
-### Subsection 1
-
-Content for subsection 1.
-
-### Subsection 2
-
-Content for subsection 2.
-
-## Conclusion
-
-Wrap up your thoughts.
+Your text.
 
 ---
 
-[[index|← Home]]
-
+[[blog/index|← Back to Blog]] | [[index|← Home]]

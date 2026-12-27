@@ -9,29 +9,24 @@ tags:
   - Studio Syro
   - Pipeline
   - Research
-date: 2025-08-14
+date: 2025-08-11
 ---
-
-**SIGGRAPH Spatial Storytelling '25** | Vancouver, BC, Canada | August 10-14, 2025
-
-## Watch the Talk
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/_g4QYLGeNAc" title="Creating a Universe from Scratch: Studio Syro's Handcrafted VR Pipeline (SIGGRAPH 2025)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-**[Watch on YouTube](https://www.youtube.com/watch?v=_g4QYLGeNAc)**
+<div class="lead-info">
+  <div class="lead-name"><strong>Conference paper and talk</strong><span>SIGGRAPH Spatial Storytelling '25</span><span>August 2025</span></div>
+  <div class="lead-links"><a href="https://www.youtube.com/watch?v=_g4QYLGeNAc">Watch on YouTube</a><a href="https://dl.acm.org/doi/10.1145/3721244.3742456">Read the paper in the ACM Digital Library</a></div>
+</div>
 
-## Authors
-
-**Peter Ariet** - Studio Syro, San Diego, USA  
-**Nick Ladd** - Studio Syro, Montreal, Canada
-
-## Publication Details
-
-- **Conference**: SIGGRAPH 2025 - Spatial Storytelling Track
-- **Date**: August 14, 2025
-- **Location**: Vancouver Convention Centre, Vancouver, BC, Canada
-- **DOI**: [10.1145/3721244.3742456](https://dl.acm.org/doi/10.1145/3721244.3742456)
-- **Proceedings**: SIGGRAPH Spatial Storytelling '25: Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Spatial Storytelling
+<div class="at-a-glance">
+  <div><strong>Authors</strong><span>Peter Ariet (Studio Syro, San Diego, USA) and Nick Ladd (Studio Syro, Montreal, Canada)</span></div>
+  <div><strong>Conference</strong><span>SIGGRAPH 2025, Spatial Storytelling Track, August 10-14, 2025</span></div>
+  <div><strong>Date</strong><span>August 11, 2025</span></div>
+  <div><strong>Location</strong><span>Vancouver Convention Centre, Vancouver, BC, Canada</span></div>
+  <div><strong>Proceedings</strong><span>SIGGRAPH Spatial Storytelling '25: Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Spatial Storytelling</span></div>
+  <div><strong>DOI</strong><span><a href="https://dl.acm.org/doi/10.1145/3721244.3742456">10.1145/3721244.3742456</a></span></div>
+</div>
 
 ## Abstract
 

@@ -13,12 +13,19 @@ tags:
   - Series
 ---
 
+![Soda Island](/static/images/optimized/tfsi/island.jpg)
+
+<div class="lead-info">
+  <div class="lead-name"><strong>VR animated series</strong><span>Studio Syro for Meta</span><span>2020 to 2023</span></div>
+</div>
+
 <div class="at-a-glance">
-  <div><strong>Role</strong><span>Lead Producer and Technical Artist, Studio Syro</span></div>
-  <div><strong>Partner</strong><span>Meta, funded and published the series</span></div>
+  <div><strong>Role</strong><span>Lead Producer and Technical Artist at Studio Syro</span></div>
+  <div><strong>Partner</strong><span>Meta, which funded and published the series</span></div>
   <div><strong>Timeline</strong><span>2020 to 2023</span></div>
+  <div><strong>Medium</strong><span>Hand-painted VR animation (Quill)</span></div>
   <div><strong>Scale</strong><span>7 episodes, over 2 hours, 5 million+ views on Meta Quest</span></div>
-  <div><strong>Recognition</strong><span>SIGGRAPH 2021, Venice 2023, Webby nominee 2024, Best VR Works (Malta) 2024</span></div>
+  <div><strong>Recognition</strong><span>SIGGRAPH 2021, Venice 2023, Webby nominee 2024, and Best VR Works (Malta) 2024</span></div>
 </div>
 
 ## Overview
@@ -78,10 +85,12 @@ Watch the series on Meta Quest if you can. A flat video does not do it justice.
 
 ## Recognition
 
-- **80th Venice International Film Festival (2023)**, Immersive, The First Ingredient
-- **Mediterranean International Film Festival (2024)**, Best VR Works, The First Ingredient
-- **Webby Awards (2024)**, Nominee, Best Narrative Experience, Silence
-- **SIGGRAPH 2021**, VR Theater, The Neon Jungle
+| Festival or award | Year | Chapter | Result |
+| --- | --- | --- | --- |
+| [[Recognitions/80th Venice International Film Festival\|80th Venice International Film Festival]] | 2023 | The First Ingredient | Immersive |
+| [[Recognitions/Mediterranean International Film Festival\|Mediterranean International Film Festival]] | 2024 | The First Ingredient | Best VR Works |
+| [[Recognitions/Webby Awards 2024\|Webby Awards]] | 2024 | Silence | Nominee, Best Narrative Experience |
+| [[Recognitions/SIGGRAPH 2021\|ACM SIGGRAPH]] | 2021 | The Neon Jungle | VR Theater |
 
 ## Gallery
 

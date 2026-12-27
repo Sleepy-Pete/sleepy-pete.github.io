@@ -9,7 +9,7 @@ Every title I have produced, by studio and partner. Each card opens a case study
 <div class="card-grid">
   <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island">
     <img src="/static/images/work/bakery.jpg" alt="Tales From Soda Island" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">Tales From Soda Island</span><span class="card-meta">Seven-episode VR animated series made in Quill. Funded and published by Meta. 5 million+ views.</span></div>
+    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">Tales From Soda Island</span><span class="card-meta">Seven-episode VR animated series made in Quill and sponsored by Meta. 5 million+ views.</span></div>
   </a>
   <a class="project-card" href="/Productions/Wevr/Location-Based-Experiences/Terracotta-Warriors">
     <img src="/static/images/wevr/slide_image_2.png" alt="Terracotta Warriors: Secrets of the First Emperor's Mausoleum" loading="lazy" />

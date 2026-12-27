@@ -1,36 +1,39 @@
 ---
 title: {{title}}
+description: "One sentence that says what the video is and what Peter Ariet did on it."
 tags:
   - video
   - project
   - 
 ---
 
-# {{title}}
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="Name of the video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-![Thumbnail](/static/images/videos/{{title}}-thumbnail.jpg)
+<div class="lead-info">
+  <div class="lead-name"><strong>Type of video</strong><span>Studio</span><span>2026</span></div>
+  <div class="lead-links"><a href="https://youtu.be/VIDEO_ID">Watch on YouTube</a></div>
+</div>
 
-## Watch the Video
+<div class="at-a-glance">
+  <div><strong>Role</strong><span>What you were responsible for</span></div>
+  <div><strong>Team</strong><span>Studios and partners</span></div>
+  <div><strong>Medium</strong><span>Tool, engine, or format</span></div>
+</div>
 
-**[Watch on YouTube](https://youtu.be/VIDEO_ID)**
+## Overview
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+What the video is.
 
-## About
+## Behind the scenes
 
-Description of the video project.
+How it was made.
 
 ## Credits
 
-- **Director**: Name
-- **Producer**: Name
-- **Your Role**: Description
-
-## Behind the Scenes
-
-Additional information about the production.
+| Credit | Name |
+| --- | --- |
+| Directed by | Name |
 
 ---
 
-[[index|← Home]]
-
+[[Productions/Studio Syro|← Back to Studio Syro]] | [[index|← Home]]

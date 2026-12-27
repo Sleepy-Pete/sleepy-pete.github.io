@@ -14,23 +14,17 @@ Studio Syro's interactive projects push the boundaries of mixed reality and hand
 
 ## Projects
 
-### PondQuest
-
-![PondQuest](/static/images/optimized/work/PondQuest_Thumbnail.jpg)
-
-**[[Productions/Studio Syro/Interactive Experiences/PondQuest|Explore PondQuest →]]**
-
-Mixed reality platformer featuring innovative hand tracking gameplay. Take control of a frog as you leap, swim, and swing through nature-filled levels.
-
-### Spatial Mailbox
-
-![Spatial Mailbox](/static/images/optimized/work/SpatialMailbox_Thumbnail.jpg)
-
-**[[Productions/Studio Syro/Interactive Experiences/Spatial Mailbox|Explore Spatial Mailbox →]]**
-
-Hand-tracking VR/AR messaging app that reimagines communication in spatial computing environments.
+<div class="card-grid">
+  <a class="project-card" href="/Productions/Studio-Syro/Interactive-Experiences/Spatial-Mailbox">
+    <img src="/static/images/optimized/work/SpatialMailbox_Thumbnail.jpg" alt="Spatial Mailbox" loading="lazy" />
+    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">Spatial Mailbox</span><span class="card-meta">Hand-tracked VR letter app. Launched on Meta Quest in May 2026.</span></div>
+  </a>
+  <a class="project-card" href="/Productions/Studio-Syro/Interactive-Experiences/PondQuest">
+    <img src="/static/images/optimized/work/PondQuest_Thumbnail.jpg" alt="PondQuest" loading="lazy" />
+    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">PondQuest</span><span class="card-meta">Mixed reality platformer played with hand tracking. Early Access on Meta Quest.</span></div>
+  </a>
+</div>
 
 ---
 
 [[Productions/Studio Syro|← Back to Studio Syro]] | [[index|← Home]]
-

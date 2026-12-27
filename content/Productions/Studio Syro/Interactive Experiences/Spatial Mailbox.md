@@ -13,22 +13,27 @@ tags:
 date: 2026-05-01
 ---
 
-## Trailer
-
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/p9p5aMJZnW8" title="Spatial Mailbox Announcement Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-**Hand-tracked VR letter app** | Studio Syro for Meta | 2023 to 2026
+<div class="lead-info">
+  <div class="lead-name"><strong>Hand-tracked VR letter app</strong><span>Studio Syro for Meta</span><span>2023 to 2026</span></div>
+  <div class="lead-links"><a href="https://www.meta.com/experiences/dear-metaverse/9146278305451259/">Get Spatial Mailbox on Meta Quest</a><a href="https://discord.gg/studiosyro">Join the Discord community</a><a href="https://studiosyro.com/spatial-mailbox">Spatial Mailbox on studiosyro.com</a></div>
+</div>
 
 <div class="at-a-glance">
-  <div><strong>Role</strong><span>Lead Producer, Studio Syro</span></div>
+  <div><strong>Role</strong><span>Lead Producer at Studio Syro</span></div>
+  <div><strong>Platform</strong><span>VR and mixed reality with hand tracking on Meta Quest</span></div>
+  <div><strong>Stack</strong><span>Unity client, Firebase backend, and React admin dashboard</span></div>
   <div><strong>Status</strong><span>Launched on Meta Quest, May 2026</span></div>
-  <div><strong>Platform</strong><span>Meta Quest, VR and mixed reality, hand tracking</span></div>
-  <div><strong>Stack</strong><span>Unity client, Firebase backend, React admin dashboard</span></div>
 </div>
 
 ## Overview
 
 Spatial Mailbox is a messaging app for Meta Quest. You write and decorate a letter with your hands, send it to a friend, and they open it in their own space in VR or mixed reality. The app started as Dear Metaverse and launched under its new name in May 2026, with a web portal at [spatialmailbox.com](https://spatialmailbox.com).
+
+## My role
+
+I produced the app from prototype to launch and built most of what runs behind it. That includes the Firebase backend (authentication, database, cloud functions, and storage), an internal React dashboard for user, letter, and notification operations, and the release and incident process. When a production issue hit on 12 May 2026, it was diagnosed and hot-fixed the same day with a written post-mortem. I run support and operations after launch.
 
 ## Key features
 
@@ -37,20 +42,10 @@ Spatial Mailbox is a messaging app for Meta Quest. You write and decorate a lett
 - **Spatial letters**: messages exist as objects in 3D space
 - **Accounts and notifications**: letters sync between devices through a cloud backend
 
-## My role
-
-I produced the app from prototype to launch and built most of what runs behind it. That includes the Firebase backend (authentication, database, cloud functions, and storage), an internal React dashboard for user, letter, and notification operations, and the release and incident process. When a production issue hit on 12 May 2026, it was diagnosed and hot-fixed the same day with a written post-mortem. I run support and operations after launch.
-
-## Links
-
-- [Get it on Meta Quest](https://www.meta.com/experiences/dear-metaverse/9146278305451259/)
-- [Join the Discord community](https://discord.gg/studiosyro)
-- [Studio Syro website](https://studiosyro.com/spatial-mailbox)
-
 ## Gallery
 
 ![Spatial Mailbox](/static/images/optimized/work/SpatialMailbox_Thumbnail.jpg)
 
 ---
 
-[[Productions/Studio Syro|← Back to Studio Syro]] | [[index|← Back to Home]]
+[[Productions/Studio Syro|← Back to Studio Syro]] | [[index|← Home]]

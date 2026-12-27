@@ -12,13 +12,12 @@ hideListing: true
 
 ## Projects
 
-### Terracotta Warriors: Secrets of the First Emperor's Mausoleum
-
-<img src="/static/images/wevr/slide_image_2.png" alt="Terracotta Warriors" />
-
-**[[Productions/Wevr/Location-Based Experiences/Terracotta Warriors|Explore Terracotta Warriors →]]**
-
-A 40-minute location-based VR experience that transports visitors inside Emperor Qin Shi Huang's mausoleum. As Line Producer, I coordinated production teams across six cities to deliver this historically accurate, large-scale immersive experience.
+<div class="card-grid">
+  <a class="project-card" href="/Productions/Wevr/Location-Based-Experiences/Terracotta-Warriors">
+    <img src="/static/images/wevr/slide_image_2.png" alt="Terracotta Warriors: Secrets of the First Emperor's Mausoleum" loading="lazy" />
+    <div class="card-body"><span class="card-kicker">Wevr for HTC VIVE Arts</span><span class="card-title">Terracotta Warriors: Secrets of the First Emperor's Mausoleum</span><span class="card-meta">40-minute location-based VR experience, up to 150 guests per session. Open in Xi'an, China.</span></div>
+  </a>
+</div>
 
 ---
 

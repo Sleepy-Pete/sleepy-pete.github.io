@@ -9,11 +9,16 @@ tags:
 hideListing: true
 ---
 
-## Terracotta Warriors: Secrets of the First Emperor's Mausoleum
-
 <iframe loading="lazy" data-poster="/static/images/wevr/slide_image_4.png" width="100%" height="400" src="https://www.youtube.com/embed/MSUy3UzvWiI" title="Terracotta Warriors VR Experience" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-## About Wevr
+<div class="at-a-glance">
+  <div><strong>Role</strong><span>Line Producer, location-based VR</span></div>
+  <div><strong>Timeline</strong><span>Sep 2024 to Jul 2025 (contract)</span></div>
+  <div><strong>Project</strong><span><a href="/Productions/Wevr/Location-Based-Experiences/Terracotta-Warriors">Terracotta Warriors: Secrets of the First Emperor's Mausoleum</a></span></div>
+  <div><strong>Partner</strong><span>HTC VIVE Arts</span></div>
+</div>
+
+## Overview
 
 Wevr is a virtual reality production company in Los Angeles. It works with creators, partners, and brands on interactive and spatial experiences.
 
@@ -30,13 +35,11 @@ Wevr specializes in creating location-based virtual reality (LBEVR) experiences 
 
 **[[Productions/Wevr/Location-Based Experiences|Learn more about Location-Based Experiences →]]**
 
-## My Role at Wevr
-
-**Line Producer, location-based VR** | Contract | Sep 2024 to Jul 2025
+## My role
 
 As **Line Producer** at Wevr, I coordinated production across Wevr and partner teams in several countries and time zones on Terracotta Warriors, from first playable through beta to the public opening in July 2025.
 
-### Key Responsibilities
+### Key responsibilities
 
 - **Multi-Location Production Coordination**: Coordinated teams in Los Angeles, Atlanta, Malta, the UK, Taipei, and Xi'an
 - **Project Management**: Kept schedules, budgets, and contracts on track with external studios
@@ -45,9 +48,12 @@ As **Line Producer** at Wevr, I coordinated production across Wevr and partner t
 
 ## Projects
 
-### [[Productions/Wevr/Location-Based Experiences/Terracotta Warriors|Terracotta Warriors: Secrets of the First Emperor's Mausoleum]]
-
-A 40-minute location-based VR experience that transports visitors inside Emperor Qin Shi Huang's mausoleum. As Line Producer, I coordinated production teams across six cities to deliver this historically accurate, large-scale immersive experience.
+<div class="card-grid">
+  <a class="project-card" href="/Productions/Wevr/Location-Based-Experiences/Terracotta-Warriors">
+    <img src="/static/images/wevr/slide_image_2.png" alt="Terracotta Warriors: Secrets of the First Emperor's Mausoleum" loading="lazy" />
+    <div class="card-body"><span class="card-kicker">Wevr for HTC VIVE Arts</span><span class="card-title">Terracotta Warriors: Secrets of the First Emperor's Mausoleum</span><span class="card-meta">40-minute location-based VR experience, up to 150 guests per session. Open in Xi'an, China.</span></div>
+  </a>
+</div>
 
 ## Wevr's earlier work
 
@@ -64,4 +70,3 @@ These are Wevr projects from before I joined. They are the company's work, not m
 ---
 
 [[index|← Home]]
-

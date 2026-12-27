@@ -9,7 +9,9 @@ tags:
 
 ![Quill](/static/images/branding/QuillLogo.png)
 
-**VR Illustration & Animation Tool** | Developed by Smoothstep (formerly Meta/Oculus)
+<div class="lead-info">
+  <div class="lead-name"><strong>VR Illustration & Animation Tool</strong><span>Developed by Smoothstep (formerly Meta/Oculus)</span></div>
+</div>
 
 ## What is Quill?
 
