@@ -1,5 +1,8 @@
 let isReaderMode = true
 
+// Before the first paint, so that the panels do not flash and the layout does not jump
+document.documentElement.setAttribute("reader-mode", "on")
+
 const emitReaderModeChangeEvent = (mode: "on" | "off") => {
   const event: CustomEventMap["readermodechange"] = new CustomEvent("readermodechange", {
     detail: { mode },
