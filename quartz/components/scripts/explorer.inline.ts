@@ -224,7 +224,10 @@ async function setupExplorer(currentSlug: FullSlug) {
       // try to scroll to the active element if it exists
       const activeElement = explorerUl.querySelector(".active")
       if (activeElement) {
-        activeElement.scrollIntoView({ behavior: "smooth" })
+        // scroll the explorer list only: scrollIntoView also scrolls the page and hides its title
+        const offset = activeElement.getBoundingClientRect().top - explorerUl.getBoundingClientRect().top
+        const middle = explorerUl.scrollTop + offset - explorerUl.clientHeight / 2
+        explorerUl.scrollTo({ top: middle, behavior: "smooth" })
       }
     }
 
