@@ -1,12 +1,12 @@
 # peterariet.com - working notes
 
-Last updated: 2026-09-30
+Last updated: 2026-12-27
 
 ## What the site is
 
 A Quartz 4.5.2 site deployed to GitHub Pages from `master` (about one minute per deploy). Two layers:
 
-- **Homepage one-pager** (`content/index.md`): the recruiter view. Hero, four stat tiles, selected work, Studio Syro and Wevr experience side by side, recognition, skills, links into the rest.
+- **Homepage** (`content/index.md`, `cssclasses: [showcase]`, styles in `quartz/styles/showcase.scss`): the work first. Name and role, one featured film, seven tiles of selected work, the Soda Island episodes, recognition, a short "About me" with the email address as text, and the newest Blog entries (`blogView: latest`). Experience and skills are on the About page. There are no contact buttons.
 - **The notebook** (everything else under `content/`): case studies per title, recognitions, publications, About. The Obsidian-style side panels (explorer, graph, backlinks) are hidden until hover or the reader-mode toggle. That is intentional; do not remove them.
 
 ## Voice and facts
@@ -24,9 +24,13 @@ Site copy follows the positioning settled in the job-search project (`~/Document
 
 ## Layout and styling
 
-- Custom styles live in `quartz/styles/custom.scss`. Shared blocks: `.card-grid` + `a.project-card`, `.gallery`, `.at-a-glance`, `.contact-bar`. Homepage-only rules are scoped under `body[data-slug="index"]`.
+- Custom styles live in `quartz/styles/custom.scss`. Shared blocks: `.card-grid` + `a.project-card`, `.gallery`, `.at-a-glance`, `.contact-bar`. The homepage layout has its own file, `showcase.scss`. Its pictures are in `static/images/home/`.
 - Between 800 and 1200 px, with reader mode on, the grid collapses to one centered column and the explorer panel floats over the left edge on hover.
+- **Blog** (`content/blog/`): one list by year that mixes posts and milestones (`quartz/components/Blog.tsx`, styles under `.blog`). The pattern comes from the Journal page of studiosyro.com. A post is a Markdown file with `date`, `kind` ("Case study" or "Note"), `description` and `image` (a path under `/static/`, also the picture of a shared link). Milestones are the `milestones:` list at the top of `content/blog/index.md`. Their pictures are 312 x 208 pixel files in `static/images/thumbs/`: `sips -s format jpeg -s formatOptions 82 -Z 370 in.png --out thumb.jpg`, then crop with `sips -c 208 312 thumb.jpg`. **This repository is public**, so a draft goes in `content/private/blog/`, which git and the build ignore; `draft: true` alone hides a post from the site but not from GitHub.
+- **Pictures at full size**: a click on an article picture opens it whole (`quartz/components/Lightbox.tsx`, styles under `.lightbox`). The page shows `static/images/optimized/<path>.jpg`, and the viewer loads `static/images/full/<path>.jpg`. For a new picture, make both: `sips -s format jpeg -s formatOptions 80 -Z 1600` for the first and `sips -s format jpeg -s formatOptions 85 -Z 3840` for the second. `data-full="/static/..."` on an `<img>` names another file. The viewer handles the Escape key itself, because the search and graph panels cancel it.
+- Every project page has the same order: the film or trailer directly under the title, without a heading; the lead information (`.lead-info`: what it is, who made it, and buttons to watch it); the facts list (`.at-a-glance`, two columns with the label above each fact); Overview, My role, details (features, extras, episodes), Credits, Recognition, Gallery. Leave out a section that has no content. The hashtags (`tags:`) show at the bottom of the page (`afterBody` in `quartz.layout.ts`). Credits and Recognition are markdown tables, and listing pages use `.card-grid`. Recognition pages start with the facts list. Headings that belong to this structure use sentence case, and years read "2020 to 2023". Start a new page from `content/templates/Project Template.md`. In a table, write a wikilink as `[[path\|label]]`.
 - YouTube embeds are swapped client-side for click-to-load posters by `quartz/components/LiteYouTube.tsx` and `scripts/ytlite.inline.ts` (styles under `.yt-lite`). Keep writing plain `<iframe src="https://www.youtube.com/embed/ID">` in content; add `data-poster="/static/..."` on the iframe to use a site image instead of the YouTube thumbnail. The real player only loads on click, so YouTube's header bar never covers the poster.
+- The film player on The Art of Change page is a frame of Studio Syro's watch page in its player-only mode (`https://studiosyro.com/the-art-of-change/watch/?embed`, style `.film-embed`). The player and the film file stay on studiosyro.com. Do not copy them here, because this repository is public.
 - Head metadata (`quartz/components/Head.tsx`): "Page - Peter Ariet" titles, canonical links, Person and WebSite JSON-LD on the homepage. `content/robots.txt` lands at the site root.
 - Light-mode gray is `#6e6e73` for contrast. Dark mode is handled by the theme colors in `quartz.config.ts`.
 
@@ -48,6 +52,13 @@ Then screenshot desktop, tablet (830 to 1150 px), and mobile in light and dark, 
 
 ## Changelog
 
+- **2026-12-24**: New homepage that shows the work first, in place of the recruiter one-pager. The Email, Résumé and LinkedIn buttons are gone, the Email link left the footer, and the address stands as text on the homepage and the About page.
+- **2026-12-23**: Design round after a review of apple.com and echeng.com. Project information moved under the film. Small pictures in the Blog list. Type sizes, a 57px menu bar, a quiet path line and plain links on every page. Project pages no longer show a date under the title, because the facts list has it.
+- **2026-12-23**: New page order, set by Peter: the film or trailer stands above the facts list, and the hashtags close the page. The two project templates match.
+- **2026-12-23**: Blog page with a timeline of 34 milestones, a menu link and a homepage tile; Home left the phone menu, because the site name under it leads home. Article pictures open at full size. "Sponsored by Meta" replaces "funded and published by Meta" on the homepage and the project cards. SIGGRAPH talk date corrected to August 11, 2025. New Case Study Template, and the Blog Post Template now matches the Blog.
+- **2026-12-23**: Project pages opened from a direct link no longer scroll down by themselves on a desktop. The Explorer used `scrollIntoView`, which also scrolled the page; it now scrolls only its own list (`explorer.inline.ts`).
+- **2026-12-23**: One page structure across the site (see Layout and styling). The facts block is now an aligned list with one row per fact, and tables have the same style. Updated: all project and chapter pages, the Studio Syro and Wevr pages, the listing pages, the recognition pages, the SIGGRAPH paper page, and the project template.
+- **2026-12-23**: The Art of Change page: the film itself plays on the page (Studio Syro's IMM web player in a frame, with Enter VR in a headset and the 360 version on a phone), links to the film on studiosyro.com, YouTube and Meta Quest, a My role section, the full credits and awards from the film's release sheet, two more stills, and descriptions for all stills. Until the `?embed` mode is live on studiosyro.com, the frame shows the normal watch page with its header.
 - **2026-09-30**: SIGGRAPH 2025 talk recording (YouTube `_g4QYLGeNAc`) embedded on the Creating a Universe from Scratch page, linked from Publications and the SIGGRAPH Spatial Storytelling 2025 recognition page.
 - **2026-09-28**: Matched the site to the updated LinkedIn profile. New headline and tab title; Studio Syro 2020 to present; Wevr as a Sep 2024 to Jul 2025 contract with the LinkedIn bullets on home, About, Wevr, and Terracotta Warriors; new open-to line; e-TechServices removed and KWEST reworded; Studio Syro page rewritten in the third person; Wevr page's older projects relabeled "Wevr's earlier work" (Matrix listed as prototypes, per wevr.com/wevrtenyears) and superlatives removed. Résumé PDF rebuilt with phone, visible LinkedIn URL, and the same facts.
 - **2026-09-05**: Click-to-load YouTube posters site-wide (no YouTube chrome on the poster, 3 to 6 MB less per page). Studio Syro logo on its page reduced to 400 px (300 px on mobile).
@@ -57,6 +68,7 @@ Then screenshot desktop, tablet (830 to 1150 px), and mobile in light and dark, 
 
 ## Open items
 
+- Blog: Peter writes the first case study. When it goes out, change the introduction and `description` in `content/blog/index.md` so that they name the case studies again.
 - Studio Syro Wikipedia article as a side project: gather independent coverage, create Wikidata items, submit through Articles for Creation with a conflict-of-interest disclosure. Founding year: 2020 (Peter confirmed his Studio Syro start as Jan 2020 on 2026-09-28, matching the VIEW article).
 - The 2025 résumé PDF is still deployed but unlinked; remove when old links no longer matter.
 - Decide the public email (gmail on the site, studiosyro.com in correspondence).
