@@ -1,120 +1,73 @@
 ---
 title: "Peter Ariet - Producer and Technical Artist | Immersive, Game, Video and Animation Production | Real-Time 3D"
 description: "Peter Ariet is a producer and technical artist in San Diego, with eight years shipping immersive, game, and real-time 3D work for Meta and HTC VIVE Arts."
+cssclasses: [showcase]
+blogView: latest
 ---
 
-<section class="hero">
-  <img class="hero-photo" src="/static/images/optimized/ProfilePhoto_Peter_480.jpg" alt="Peter Ariet" width="132" height="132" />
-  <div class="hero-text">
+<div class="intro">
+  <div>
     <h1>Peter Ariet</h1>
-    <p class="hero-role">Producer and Technical Artist</p>
-    <p class="hero-disciplines"><span>Immersive, Game, Video and Animation Production</span><span>Real-Time 3D</span><span>San Diego</span></p>
-    <p class="hero-summary">Eight years shipping interactive software and real-time 3D products for Meta and HTC VIVE Arts. I run delivery end to end: budgets, contracts, vendors, teams across continents, testing, and release.</p>
-    <p class="hero-links">
-      <a href="mailto:pjpariet@gmail.com">Email</a>
-      <a href="/static/Ariet_Peter_Producer_Resume_2026.pdf">Résumé (PDF)</a>
-      <a href="https://www.linkedin.com/in/peter-ariet/">LinkedIn</a>
-    </p>
+    <p class="role">Producer and Technical Artist</p>
   </div>
+  <div>
+    <p class="intro-text">Eight years shipping interactive software and real-time 3D products for Meta and HTC VIVE Arts.</p>
+  </div>
+</div>
+
+<div class="feature">
+  <a href="/Productions/Studio-Syro/Animated-Experiences/The-Art-of-Change"><img src="/static/images/home/art-of-change.jpg" alt="A glowing yellow sun in a field of painted planets, from The Art of Change" width="1920" height="1080" /></a>
+  <div class="feature-text">
+    <p class="kicker">Now online</p>
+    <h2>The Art of Change</h2>
+    <p>A 10-minute VR film with the musician DROELOE, painted by hand in Quill. It now plays in a web browser and in a VR headset.</p>
+    <p class="quiet">I produced it and spatialized its audio. It was selected for Venice 2024 and SXSW 2025.</p>
+    <p class="links"><a class="pill" href="/Productions/Studio-Syro/Animated-Experiences/The-Art-of-Change">Watch the film</a></p>
+  </div>
+</div>
+
+<section>
+<div class="section-head"><h2>Selected work</h2><a href="/Productions/">All productions</a></div>
+<div class="tiles">
+  <a class="tile wide pale" href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/"><img src="/static/images/home/soda-island.jpg" alt="Soda Island in a calm sea under pink clouds" loading="lazy" /><div class="tile-text"><span>Studio Syro for Meta</span><strong>Tales From Soda Island</strong><span>Seven-episode VR animated series with 5 million+ views</span></div></a>
+  <a class="tile tall" href="/Productions/Wevr/Location-Based-Experiences/Terracotta-Warriors"><img src="/static/images/home/terracotta-warriors.jpg" alt="A terracotta warrior in front of the army" loading="lazy" /><div class="tile-text"><span>Wevr for HTC VIVE Arts</span><strong>Terracotta Warriors</strong><span>Location-based VR for up to 150 guests per session in Xi'an</span></div></a>
+  <a class="tile" href="/Productions/Studio-Syro/Interactive-Experiences/Spatial-Mailbox"><img src="/static/images/home/spatial-mailbox.jpg" alt="Spatial Mailbox" loading="lazy" /><div class="tile-text"><span>Studio Syro for Meta</span><strong>Spatial Mailbox</strong><span>Hand-tracked VR letter app</span></div></a>
+  <a class="tile" href="/Productions/Studio-Syro/Animated-Experiences/Reimagined-Volume-I---Nyssa"><img src="/static/images/home/nyssa.jpg" alt="Nyssa" loading="lazy" /><div class="tile-text"><span>Studio Syro with Very Cavaliere Productions</span><strong>Reimagined Volume I: Nyssa</strong><span>15-minute VR short film</span></div></a>
+  <a class="tile" href="/Productions/Studio-Syro/Interactive-Experiences/PondQuest"><img src="/static/images/home/pondquest.jpg" alt="A small frog on a lily pad in a dark pond" loading="lazy" /><div class="tile-text"><span>Studio Syro for Meta</span><strong>PondQuest</strong><span>Mixed reality platformer</span></div></a>
+  <a class="tile half" href="https://horizon.meta.com/world/26484470594548258/"><img src="/static/images/home/river-rush.jpg" alt="A river between red canyon rocks" loading="lazy" /><div class="tile-text"><span>Studio Syro on Meta Horizon Worlds</span><strong>River Rush</strong><span>Free-to-play multiplayer kayak racing</span></div></a>
+  <a class="tile half" href="/Productions/Studio-Syro/Technical-Art-Reel-2024"><img src="/static/images/home/technical-art.jpg" alt="An audio session and an editor window inside a painted VR scene" loading="lazy" /><div class="tile-text"><span>Studio Syro</span><strong>Technical Art Reel</strong><span>Technical art direction and pipeline development</span></div></a>
+</div>
 </section>
 
-<div class="facts">
-  <div class="fact"><span class="fact-number">8 years</span><span class="fact-label">delivering interactive software and real-time 3D</span></div>
-  <div class="fact"><span class="fact-number">8 titles</span><span class="fact-label">shipped on Meta Quest, four of them commissioned by Meta</span></div>
-  <div class="fact"><span class="fact-number">5 million+</span><span class="fact-label">views for Tales From Soda Island, funded and published by Meta</span></div>
-  <div class="fact"><span class="fact-number">3 years</span><span class="fact-label">selected at the Venice International Film Festival (2022, 2023, 2024)</span></div>
+<section>
+<div class="section-head"><h2>Seven episodes of Soda Island</h2><a href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/">About the series</a></div>
+<div class="strip" tabindex="0" role="group" aria-label="Episodes of Tales From Soda Island">
+  <a href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/Ch-1---The-Multiverse-Bakery"><img src="/static/images/home/episode-1.jpg" alt="" loading="lazy" width="720" height="405" />1. The Multiverse Bakery</a>
+  <a href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/Ch-2---The-Neon-Jungle"><img src="/static/images/home/episode-2.jpg" alt="" loading="lazy" width="720" height="405" />2. The Neon Jungle</a>
+  <a href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/Ch-3---The-Quantum-Race"><img src="/static/images/home/episode-3.jpg" alt="" loading="lazy" width="720" height="405" />3. The Quantum Race</a>
+  <a href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/Ch-4---The-Golden-Record"><img src="/static/images/home/episode-4.jpg" alt="" loading="lazy" width="720" height="405" />4. The Golden Record</a>
+  <a href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/Ch-5---The-School-Trip"><img src="/static/images/home/episode-5.jpg" alt="" loading="lazy" width="720" height="405" />5. The School Trip</a>
+  <a href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/Ch-6---Silence"><img src="/static/images/home/episode-6.jpg" alt="" loading="lazy" width="720" height="405" />6. Silence</a>
+  <a href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/Ch-7---The-First-Ingredient"><img src="/static/images/home/episode-7.jpg" alt="" loading="lazy" width="720" height="405" />7. The First Ingredient</a>
 </div>
+</section>
 
-## Selected work
-
-<div class="card-grid">
-  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island">
-    <img src="/static/images/work/bakery.jpg" alt="Tales From Soda Island" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">Tales From Soda Island</span><span class="card-meta">Seven-episode VR animated series. Funded and published by Meta. 5 million+ views. Venice 2023, SIGGRAPH 2021, Webby nominee 2024.</span></div>
-  </a>
-  <a class="project-card" href="/Productions/Wevr/Location-Based-Experiences/Terracotta-Warriors">
-    <img src="/static/images/wevr/slide_image_2.png" alt="Terracotta Warriors: Secrets of the First Emperor's Mausoleum" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Wevr for HTC VIVE Arts</span><span class="card-title">Terracotta Warriors: Secrets of the First Emperor's Mausoleum</span><span class="card-meta">40-minute location-based VR experience for up to 150 guests per session. Open to the public in Xi'an, China since July 2025.</span></div>
-  </a>
-  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/The-Art-of-Change">
-    <img src="/static/images/optimized/artofchange/promoposter.jpg" alt="The Art of Change" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro with DROELOE</span><span class="card-title">The Art of Change</span><span class="card-meta">VR album experience built with the musician DROELOE. Venice 2024 and SXSW 2025 selections.</span></div>
-  </a>
-  <a class="project-card" href="/Productions/Studio-Syro/Interactive-Experiences/Spatial-Mailbox">
-    <img src="/static/images/optimized/work/SpatialMailbox_Thumbnail.jpg" alt="Spatial Mailbox" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">Spatial Mailbox</span><span class="card-meta">Hand-tracked VR letter app, launched on Meta Quest in May 2026. I built the backend, the admin dashboard, and the release process.</span></div>
-  </a>
-  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/Reimagined-Volume-I---Nyssa">
-    <img src="/static/images/nyssa/nyssa-hero.jpg" alt="Reimagined Volume I: Nyssa" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro with Very Cavaliere Productions</span><span class="card-title">Reimagined Volume I: Nyssa</span><span class="card-meta">15-minute VR short film released on Meta Quest TV. Venice 2022 and SIGGRAPH 2023 VR Theater selections.</span></div>
-  </a>
-  <a class="project-card" href="/Productions/Studio-Syro/Interactive-Experiences/PondQuest">
-    <img src="/static/images/optimized/work/PondQuest_Thumbnail.jpg" alt="PondQuest" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">PondQuest</span><span class="card-meta">Mixed reality platformer played with hand tracking. Early Access on Meta Quest.</span></div>
-  </a>
+<section>
+<div class="section-head"><h2>Recognition</h2><a href="/Recognitions/">All recognitions</a></div>
+<div class="awards">
+  <a href="/Recognitions/81st-Venice-International-Film-Festival"><strong>Venice</strong><span>Immersive selections in 2022, 2023 and 2024</span></a>
+  <a href="/Recognitions/SXSW-2025"><strong>SXSW</strong><span>Narrative VR selection in 2025</span></a>
+  <a href="/publications/Creating-a-Universe-from-Scratch"><strong>SIGGRAPH</strong><span>VR Theater in 2021 and 2023, and a published paper in 2025</span></a>
+  <a href="/Recognitions/Webby-Awards-2024"><strong>Webby Awards</strong><span>Nominee for Best Narrative Experience in 2024</span></a>
+  <a href="/Recognitions/Mediterranean-International-Film-Festival"><strong>Best VR Works</strong><span>Mediterranean International Film Festival in 2024</span></a>
 </div>
+</section>
 
-<a href="/Productions/" class="cta-link">All productions →</a>
-
-## Experience
-
-<div class="experience">
-  <div class="job">
-    <h3>Studio Syro</h3>
-    <p class="job-meta">Lead Producer, 2020 to present. Commissioned interactive production for Meta. San Diego, distributed team.</p>
-    <ul>
-      <li>Delivered four products for Meta, including the seven-episode <em>Tales From Soda Island</em> series, with 5 million+ views.</li>
-      <li>Launched Spatial Mailbox on Meta Quest in May 2026. Built its backend, admin dashboard, and release process, and run support after launch.</li>
-      <li>Produce and operate River Rush, a free-to-play multiplayer world on Meta Horizon Worlds, live since April 2026.</li>
-      <li>Write and negotiate contracts and milestone invoices with Meta, track spend every week, and re-scope early when a milestone is at risk.</li>
-      <li>Hire, contract, and manage a distributed international team and a vendor network of studios, engineers, composers, and sound designers.</li>
-      <li>Hold performance budgets for standalone headsets, and built the Quill-to-engine pipeline and shader work the series shipped on.</li>
-    </ul>
+<section class="about">
+  <img src="/static/images/optimized/ProfilePhoto_Peter_480.jpg" alt="Peter Ariet" loading="lazy" width="180" height="180" />
+  <div>
+    <div class="section-head"><h2>About me</h2><a href="/about">Full background</a></div>
+    <p>I run delivery end to end: budgets, contracts, vendors, teams across continents, testing, and release. I also build shaders, pipelines and spatial audio.</p>
+    <p>If you want to reach me, my email address is <span class="address">pjpariet@gmail.com</span>.</p>
   </div>
-  <div class="job">
-    <h3>Wevr</h3>
-    <p class="job-meta">Line Producer, location-based VR, contract, Sep 2024 to Jul 2025. <em>Terracotta Warriors: Secrets of the First Emperor's Mausoleum</em>, for HTC VIVE Arts. Los Angeles and Xi'an.</p>
-    <ul>
-      <li>Coordinated production across Wevr and partner teams in Los Angeles, Atlanta, Malta, the UK, Taipei, and Xi'an, reporting to the CEO.</li>
-      <li>Kept schedules, budgets, and contracts on track with external studios, including the Atlanta interactive developer MotR.</li>
-      <li>Tracked builds, reviews, and fixes from first playable through beta to the public opening in July 2025, running in Unreal Engine on standalone VIVE Focus Vision headsets for up to 150 guests per session.</li>
-      <li>Organized script, dialogue, and voice-over reviews and historical-accuracy approvals with HTC VIVE Arts.</li>
-    </ul>
-  </div>
-</div>
-
-<p class="earlier"><strong>Earlier:</strong> KWEST, Producer and Technical Artist (2018 to 2019). Perilous Orbit, Technical Artist Intern (2017 to 2018). University of Florida, BA in Digital Arts and Sciences.</p>
-
-<a href="/about" class="cta-link">Full background →</a>
-
-## Recognition
-
-<ul class="compact">
-  <li><strong>Venice International Film Festival, Immersive:</strong> The Art of Change (2024), Tales From Soda Island: The First Ingredient (2023), Reimagined Vol. I: Nyssa (2022)</li>
-  <li><strong>SXSW 2025:</strong> Narrative VR selection, The Art of Change</li>
-  <li><strong>SIGGRAPH:</strong> Spatial Storytelling 2025, published paper with Nick Ladd. VR Theater 2023, Nyssa. VR Theater 2021, The Neon Jungle</li>
-  <li><strong>Webby Awards 2024:</strong> Nominee, Best Narrative Experience, Silence</li>
-  <li><strong>Mediterranean International Film Festival 2024:</strong> Best VR Works, The First Ingredient</li>
-</ul>
-
-<a href="/Recognitions/" class="cta-link">All recognitions →</a>
-
-## Skills
-
-<ul class="compact">
-  <li><strong>Production and program management:</strong> contracts, milestones and invoicing, budgets and spend tracking, risk registers, acceptance criteria and testing, vendor management, Agile and Kanban, release planning, festival submissions</li>
-  <li><strong>Engines and XR:</strong> Unity (Quest and Android), Unreal Engine 5, OpenXR, Meta Presence Platform, hand tracking, passthrough, location-based VR, Quill-to-engine pipelines, spatial audio design and implementation</li>
-  <li><strong>Technical:</strong> GLSL, HLSL, Shader Graph, Vulkan, Unity Profiler and Unreal Insights, Firebase, Node.js, TypeScript, REST and WebSocket, Python data pipelines and model evaluation</li>
-  <li><strong>Tools:</strong> Git, Perforce, CI/CD, Figma, Adobe CC, Miro, Notion, Asana, Trello, Ableton Live</li>
-</ul>
-
-## Explore the full site
-
-This page is the short version. Every project has its own case study, and the rest of the site works like a notebook you can browse.
-
-<div class="explore">
-  <a class="explore-link" href="/Productions/"><strong>Productions</strong><span>Case studies for every title, by studio</span></a>
-  <a class="explore-link" href="/Recognitions/"><strong>Recognitions</strong><span>Festival selections, awards, and the published paper</span></a>
-  <a class="explore-link" href="/publications/"><strong>Publications</strong><span>SIGGRAPH 2025 paper on Studio Syro's VR pipeline</span></a>
-  <a class="explore-link" href="/about"><strong>About</strong><span>Full background, experience, and skills</span></a>
-</div>
+</section>

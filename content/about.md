@@ -9,7 +9,7 @@ I run delivery end to end: scoping, budgets, contracts, schedules, vendors, test
 
 My job is to keep vision, process, and execution aligned so teams can do their best work and ship with confidence. I care about the overlap between creative and technical work, because that is where the strongest results come from.
 
-I am open to producer, technical producer, production manager, creative producer, and creative technologist roles. Email me at [pjpariet@gmail.com](mailto:pjpariet@gmail.com) or download my [résumé (PDF)](/static/Ariet_Peter_Producer_Resume_2026.pdf).
+I am open to producer, technical producer, production manager, creative producer, and creative technologist roles. If you want to reach me, my email address is pjpariet<!-- keeps the address as text -->@gmail.com. You can also download my [résumé (PDF)](/static/Ariet_Peter_Producer_Resume_2026.pdf).
 
 ## Experience
 
