@@ -1,5 +1,7 @@
 ---
 title: Ch 7 - The First Ingredient
+description: "The First Ingredient is chapter 7 of Tales From Soda Island, a hand-painted VR series by Studio Syro. A group of Sodians sets out to restore balance to the island. Selected for Venice in 2023."
+socialImage: images/share/chapter-7.jpg
 tags:
   - VR
   - Animation

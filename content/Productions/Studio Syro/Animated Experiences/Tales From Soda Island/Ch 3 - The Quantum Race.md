@@ -1,5 +1,7 @@
 ---
 title: Ch 3 - The Quantum Race
+description: "The Quantum Race is chapter 3 of Tales From Soda Island, a hand-painted VR series by Studio Syro. Racers compete for the grand prize on a subatomic racetrack."
+socialImage: images/share/chapter-3.jpg
 tags:
   - VR
   - Animation

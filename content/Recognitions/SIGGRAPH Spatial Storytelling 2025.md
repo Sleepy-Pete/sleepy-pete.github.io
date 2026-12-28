@@ -1,5 +1,7 @@
 ---
 title: SIGGRAPH Spatial Storytelling 2025
+description: "Peter Ariet and Nick Ladd presented Creating a Universe from Scratch, a paper and talk about Studio Syro's VR pipeline, at SIGGRAPH 2025."
+socialImage: images/share/studio-syro-pipeline.jpg
 tags:
   - award
   - SIGGRAPH

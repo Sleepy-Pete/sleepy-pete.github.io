@@ -1,5 +1,7 @@
 ---
 title: Interactive Experiences
+description: "Studio Syro's interactive titles: Spatial Mailbox and PondQuest, played with hand tracking on Meta Quest, and River Rush, a kayak racing world on Meta Horizon Worlds."
+socialImage: images/share/spatial-mailbox.jpg
 tags:
   - VR
   - MixedReality
@@ -22,6 +24,10 @@ Studio Syro's interactive projects push the boundaries of mixed reality and hand
   <a class="project-card" href="/Productions/Studio-Syro/Interactive-Experiences/PondQuest">
     <img src="/static/images/optimized/work/PondQuest_Thumbnail.jpg" alt="PondQuest" loading="lazy" />
     <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">PondQuest</span><span class="card-meta">Mixed reality platformer played with hand tracking. Early Access on Meta Quest.</span></div>
+  </a>
+  <a class="project-card" href="https://horizon.meta.com/world/26484470594548258/">
+    <img src="/static/images/home/river-rush.jpg" alt="River Rush" loading="lazy" />
+    <div class="card-body"><span class="card-kicker">Studio Syro on Meta Horizon Worlds</span><span class="card-title">River Rush</span><span class="card-meta">Free-to-play multiplayer kayak racing.</span></div>
   </a>
 </div>
 

@@ -1,5 +1,7 @@
 ---
 title: Webby Awards 2024
+description: "Tales From Soda Island, Chapter 6: Silence by Studio Syro was a nominee for Best Narrative Experience at the 2024 Webby Awards."
+socialImage: images/share/chapter-6.jpg
 tags:
   - award
   - Webby Awards

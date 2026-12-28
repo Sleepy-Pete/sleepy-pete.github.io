@@ -1,5 +1,7 @@
 ---
 title: SIGGRAPH 2021
+description: "Tales From Soda Island, Chapter 2: The Neon Jungle by Studio Syro was selected for the VR Theater at SIGGRAPH 2021."
+socialImage: images/share/chapter-2.jpg
 tags:
   - award
   - SIGGRAPH

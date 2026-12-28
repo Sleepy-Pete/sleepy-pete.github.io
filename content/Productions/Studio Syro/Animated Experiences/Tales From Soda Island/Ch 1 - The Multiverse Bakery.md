@@ -1,5 +1,7 @@
 ---
 title: Ch 1 - The Multiverse Bakery
+description: "The Multiverse Bakery is chapter 1 of Tales From Soda Island, a hand-painted VR series by Studio Syro. The viewer sees a strange ritual in a bakery with shifting rooms."
+socialImage: images/share/chapter-1.jpg
 tags:
   - VR
   - Animation

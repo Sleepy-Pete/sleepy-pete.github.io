@@ -1,5 +1,7 @@
 ---
 title: Technical Art Reel 2024
+description: "Peter Ariet's technical art reel for 2024 shows VR animation production, technical art direction and pipeline development on five Studio Syro titles."
+socialImage: images/share/technical-art.jpg
 tags:
   - VR
   - TechnicalArt

@@ -1,5 +1,7 @@
 ---
 title: "Publications & Research"
+description: "Papers and talks by Peter Ariet about VR animation and spatial storytelling, with the SIGGRAPH 2025 paper on Studio Syro's VR pipeline."
+socialImage: images/share/studio-syro-pipeline.jpg
 tags:
   - Publications
   - Research

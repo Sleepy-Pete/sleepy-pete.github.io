@@ -1,5 +1,7 @@
 ---
 title: Mediterranean International Film Festival
+description: "Tales From Soda Island, Chapter 7: The First Ingredient by Studio Syro received the Best VR Works award at the Mediterranean International Film Festival in Malta in 2024."
+socialImage: images/share/chapter-7.jpg
 tags:
   - award
   - Malta

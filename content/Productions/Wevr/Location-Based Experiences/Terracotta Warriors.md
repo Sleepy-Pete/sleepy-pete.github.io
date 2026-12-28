@@ -1,5 +1,6 @@
 ---
 title: Terracotta Warriors - Secrets of the First Emperor's Mausoleum
+description: "Terracotta Warriors is a 40-minute location-based VR experience in Xi'an, China, for up to 150 guests per session. Peter Ariet was Line Producer at Wevr."
 subtitle: Location-Based VR Experience
 tags:
   - VR
@@ -9,7 +10,7 @@ tags:
   - Producer
   - UnrealEngine
 date: 2025-07-29
-socialImage: images/wevr/slide_image_2.png
+socialImage: images/share/terracotta-warriors.jpg
 ---
 
 <iframe loading="lazy" data-poster="/static/images/wevr/slide_image_2.png" width="100%" height="400" src="https://www.youtube.com/embed/WkQBdG4m8WA" title="Terracotta Warriors VR Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

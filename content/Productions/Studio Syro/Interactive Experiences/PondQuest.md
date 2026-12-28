@@ -1,5 +1,7 @@
 ---
 title: "PondQuest"
+description: "PondQuest is a mixed reality platformer for Meta Quest, played with hand tracking. The player guides a frog up through the levels of a pond. Peter Ariet is Lead Producer at Studio Syro."
+socialImage: images/share/pondquest.jpg
 tags:
   - VR
   - Mixed Reality

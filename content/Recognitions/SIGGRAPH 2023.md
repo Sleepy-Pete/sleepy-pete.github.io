@@ -1,5 +1,7 @@
 ---
 title: SIGGRAPH 2023
+description: "Reimagined Volume I: Nyssa, directed by Julie Cavaliere and animated by Studio Syro, was selected for the VR Theater at SIGGRAPH 2023 in Los Angeles."
+socialImage: images/share/nyssa.jpg
 tags:
   - award
   - SIGGRAPH

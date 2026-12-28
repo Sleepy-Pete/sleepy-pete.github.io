@@ -1,5 +1,7 @@
 ---
 title: Mixed Reality (MR)
+description: "What mixed reality is, and how Studio Syro uses it with hand tracking in PondQuest and Spatial Mailbox on Meta Quest."
+socialImage: images/share/pondquest.jpg
 subtitle: Blending Physical and Virtual Worlds
 tags:
   - MR

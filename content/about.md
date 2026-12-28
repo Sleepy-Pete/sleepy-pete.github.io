@@ -1,6 +1,7 @@
 ---
 title: About Me
 description: "Peter Ariet is a producer and technical artist in San Diego, with eight years shipping immersive, game, and real-time 3D work for Meta and HTC VIVE Arts."
+socialImage: images/share/peter-ariet.jpg
 ---
 
 I am a producer and technical artist based in San Diego, working in immersive, game, video, and animation production and real-time 3D. For eight years I have shipped immersive, game, and real-time 3D work for Meta and HTC VIVE Arts, as the lead producer and as a hands-on technical lead.

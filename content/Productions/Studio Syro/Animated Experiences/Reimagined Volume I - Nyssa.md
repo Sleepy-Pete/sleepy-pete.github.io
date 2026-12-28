@@ -1,5 +1,7 @@
 ---
 title: "Reimagined Volume I: Nyssa"
+description: "Reimagined Volume I: Nyssa is a 15-minute VR animated film painted in Quill, selected for Venice in 2022 and SIGGRAPH in 2023. Peter Ariet was Lead Producer at Studio Syro."
+socialImage: images/share/nyssa.jpg
 tags:
   - VR
   - Animation

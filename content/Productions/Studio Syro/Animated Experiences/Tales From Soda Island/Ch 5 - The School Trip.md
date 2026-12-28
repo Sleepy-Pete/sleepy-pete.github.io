@@ -1,5 +1,7 @@
 ---
 title: Ch 5 - The School Trip
+description: "The School Trip is chapter 5 of Tales From Soda Island, a hand-painted VR series by Studio Syro. It follows a drop of glucose rain across the island until it becomes a soft drink."
+socialImage: images/share/chapter-5.jpg
 tags:
   - VR
   - Animation

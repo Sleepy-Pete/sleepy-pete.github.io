@@ -1,5 +1,7 @@
 ---
 title: Ch 2 - The Neon Jungle
+description: "The Neon Jungle is chapter 2 of Tales From Soda Island, a hand-painted VR series by Studio Syro. A Tadpolotl carries a package through the jungle."
+socialImage: images/share/chapter-2.jpg
 tags:
   - VR
   - Animation

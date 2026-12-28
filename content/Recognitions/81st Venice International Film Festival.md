@@ -1,5 +1,7 @@
 ---
 title: 81st Venice International Film Festival
+description: "The Art of Change, a VR film by Studio Syro and DROELOE, was selected for Venice Immersive at the 81st Venice International Film Festival in 2024."
+socialImage: images/share/the-art-of-change.jpg
 tags:
   - award
   - Venice

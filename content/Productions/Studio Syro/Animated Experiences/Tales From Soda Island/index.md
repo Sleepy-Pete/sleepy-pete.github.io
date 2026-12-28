@@ -1,6 +1,7 @@
 ---
 title: Tales From Soda Island
-description: "Seven-episode VR animated series made in Quill, funded and published by Meta, with 5 million+ views. Produced by Peter Ariet at Studio Syro."
+description: "Tales From Soda Island is a seven-episode VR animated series made in Quill and sponsored by Meta, with 5 million+ views. Produced by Peter Ariet at Studio Syro."
+socialImage: images/share/soda-island.jpg
 hideListing: true
 tags:
   - VR

@@ -1,6 +1,7 @@
 ---
 title: {{title}}
 description: "One sentence that says what the project is and what Peter Ariet did on it."
+socialImage: images/share/PICTURE.jpg
 tags:
   - project
   - 

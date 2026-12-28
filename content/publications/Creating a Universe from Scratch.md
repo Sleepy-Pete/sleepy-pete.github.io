@@ -1,5 +1,7 @@
 ---
 title: "Creating a Universe from Scratch: Studio Syro's Handcrafted VR Pipeline"
+description: "A SIGGRAPH 2025 paper and talk by Peter Ariet and Nick Ladd about how Studio Syro makes animated stories inside VR with Quill."
+socialImage: images/share/studio-syro-pipeline.jpg
 tags:
   - Publication
   - SIGGRAPH

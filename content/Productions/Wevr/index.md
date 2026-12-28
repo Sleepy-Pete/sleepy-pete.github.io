@@ -1,5 +1,7 @@
 ---
 title: Wevr
+description: "Peter Ariet was Line Producer at Wevr from September 2024 to July 2025, on the location-based VR experience Terracotta Warriors with HTC VIVE Arts."
+socialImage: images/share/terracotta-warriors.jpg
 subtitle: Immersive Storytelling & Location-Based VR
 tags:
   - VR

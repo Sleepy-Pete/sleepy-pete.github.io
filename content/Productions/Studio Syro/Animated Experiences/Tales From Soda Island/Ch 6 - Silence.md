@@ -1,5 +1,7 @@
 ---
 title: Ch 6 - Silence
+description: "Silence is chapter 6 of Tales From Soda Island, a hand-painted VR series by Studio Syro. An unwelcome visitor interrupts a ritual on the coast. Webby Awards nominee in 2024."
+socialImage: images/share/chapter-6.jpg
 tags:
   - VR
   - Animation

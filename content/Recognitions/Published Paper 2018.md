@@ -1,5 +1,6 @@
 ---
 title: Published Paper 2018
+description: "Assessing the Effectiveness of Emoticon-Like Scripting in Computer Programming, a peer-reviewed paper published by Springer in 2018."
 tags:
   - publication
   - research

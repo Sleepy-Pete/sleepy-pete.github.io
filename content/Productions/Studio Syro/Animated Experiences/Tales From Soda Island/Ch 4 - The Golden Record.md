@@ -1,5 +1,7 @@
 ---
 title: Ch 4 - The Golden Record
+description: "The Golden Record is chapter 4 of Tales From Soda Island, a hand-painted VR series by Studio Syro. A worker in an ant colony finds an alien artifact that fell from the stars."
+socialImage: images/share/chapter-4.jpg
 tags:
   - VR
   - Animation

@@ -1,5 +1,7 @@
 ---
 title: Location-Based Experiences (LBE)
+description: "What location-based VR is and what it needs from a venue, with Terracotta Warriors in Xi'an, produced at Wevr with HTC VIVE Arts, as the project."
+socialImage: images/share/terracotta-warriors.jpg
 subtitle: Immersive Entertainment at Scale
 tags:
   - LBE

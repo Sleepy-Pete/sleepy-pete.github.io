@@ -1,5 +1,7 @@
 ---
 title: 79th Venice International Film Festival
+description: "Reimagined Volume I: Nyssa, directed by Julie Cavaliere and animated by Studio Syro, was selected for Venice Immersive at the 79th Venice International Film Festival in 2022."
+socialImage: images/share/nyssa.jpg
 tags:
   - award
   - Venice

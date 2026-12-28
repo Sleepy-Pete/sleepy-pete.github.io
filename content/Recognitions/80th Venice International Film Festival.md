@@ -1,5 +1,7 @@
 ---
 title: 80th Venice International Film Festival
+description: "Tales From Soda Island, Chapter 7: The First Ingredient by Studio Syro was selected for Venice Immersive at the 80th Venice International Film Festival in 2023."
+socialImage: images/share/chapter-7.jpg
 tags:
   - award
   - Venice

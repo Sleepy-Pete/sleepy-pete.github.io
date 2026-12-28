@@ -1,6 +1,7 @@
 ---
 title: "Spatial Mailbox"
 description: "Spatial Mailbox is a hand-tracked VR letter app on Meta Quest, launched May 2026. Peter Ariet produced it and built the backend, admin dashboard, and release process."
+socialImage: images/share/spatial-mailbox.jpg
 aliases:
   - Productions/Studio Syro/Interactive Experiences/Dear Metaverse
 tags:
@@ -13,7 +14,7 @@ tags:
 date: 2026-05-01
 ---
 
-<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/p9p5aMJZnW8" title="Spatial Mailbox Announcement Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe loading="lazy" data-poster="/static/images/optimized/work/SpatialMailbox_Thumbnail.jpg" width="560" height="315" src="https://www.youtube.com/embed/p9p5aMJZnW8" title="Spatial Mailbox Announcement Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 <div class="lead-info">
   <div class="lead-name"><strong>Hand-tracked VR letter app</strong><span>Studio Syro for Meta</span><span>2023 to 2026</span></div>

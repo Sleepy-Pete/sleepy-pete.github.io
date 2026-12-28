@@ -1,5 +1,7 @@
 ---
 title: Recognitions and Awards
+description: "Festival selections, awards and talks for Peter Ariet's work, at Venice, SXSW, SIGGRAPH, the Webby Awards and the Mediterranean International Film Festival."
+socialImage: images/share/the-art-of-change.jpg
 tags:
   - awards
   - recognition

@@ -158,10 +158,13 @@ export const CustomOgImages: QuartzEmitterPlugin<Partial<SocialImageOptions>> = 
               : undefined
             const defaultOgImagePath = `https://${baseUrl}/static/og-image.png`
             const ogImagePath = userDefinedOgImagePath ?? generatedOgImagePath ?? defaultOgImagePath
-            const ogImageMimeType = `image/${(getFileExtension(ogImagePath) ?? ".png").replace(".", "")}`
+            const ogImageMimeType = `image/${(getFileExtension(ogImagePath) ?? ".png").replace(".", "").replace("jpg", "jpeg")}`
+            // The pictures in static/images/share are made at the size of a preview card
+            const hasCardSize =
+              !userDefinedOgImagePath || userDefinedOgImagePath.includes("/images/share/")
             return (
               <>
-                {!userDefinedOgImagePath && (
+                {hasCardSize && (
                   <>
                     <meta property="og:image:width" content={fullOptions.width.toString()} />
                     <meta property="og:image:height" content={fullOptions.height.toString()} />

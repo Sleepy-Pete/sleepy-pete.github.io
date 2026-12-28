@@ -1,5 +1,7 @@
 ---
 title: Quill
+description: "Quill is a VR illustration and animation tool. Studio Syro paints and animates its VR films in it, such as Tales From Soda Island and The Art of Change."
+socialImage: images/share/studio-syro-pipeline.jpg
 tags:
   - VR
   - Animation

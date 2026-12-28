@@ -1,5 +1,7 @@
 ---
 title: Animated Experiences
+description: "Studio Syro's VR animation, painted by hand in Quill: Tales From Soda Island, The Art of Change and Reimagined Volume I: Nyssa."
+socialImage: images/share/soda-island.jpg
 tags:
   - VR
   - Animation
