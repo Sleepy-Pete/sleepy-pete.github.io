@@ -1,0 +1,297 @@
+// ============================================
+// Film map: the places where a film was shown (`data-film-map`, util/filmMap.ts)
+// ============================================
+// The outlines are masks, so they take their colour from the theme.
+
+.film-map {
+  --map-land: var(--lightgray);
+  --map-dot: var(--secondary);
+  --map-ground: var(--light);
+  --map-text: var(--darkgray);
+  --map-strong: var(--dark);
+  --map-label: var(--gray);
+  --map-line: var(--lightgray);
+
+  margin: 1.25rem 0 2.5rem;
+  isolation: isolate; // the z-index values below stay inside the map
+}
+
+.film-map-numbers {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: 0 2.5rem;
+
+  strong {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--map-strong);
+  }
+
+  span {
+    font-size: 0.8125rem;
+    color: var(--map-label);
+  }
+}
+
+.film-map-view {
+  position: relative;
+  margin-top: 1.5rem;
+}
+
+.film-map-land {
+  background: var(--map-land);
+}
+
+.film-map-world .film-map-land {
+  aspect-ratio: 1000 / 420;
+  mask: url("/static/maps/world.svg") center / 100% 100% no-repeat;
+}
+
+.film-map-europe .film-map-land {
+  aspect-ratio: 1000 / 800;
+  mask: url("/static/maps/europe.svg") center / 100% 100% no-repeat;
+}
+
+// --- A place: a point with its name beside it ---
+.film-map-pin,
+.film-map-dot {
+  position: absolute;
+  width: 0;
+  height: 0;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: -4.5px;
+    left: -4.5px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--map-dot);
+    box-shadow: 0 0 0 1.5px var(--map-ground);
+    z-index: 1; // above the larger targets, so that two near places both react
+  }
+}
+
+.film-map-dot::before {
+  top: -2px;
+  left: -2px;
+  width: 4px;
+  height: 4px;
+  box-shadow: none;
+}
+
+.film-map-name {
+  position: absolute;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--map-text);
+  text-shadow:
+    0 0 2px var(--map-ground),
+    0 0 2px var(--map-ground),
+    0 0 4px var(--map-ground);
+}
+
+.film-map-label-right .film-map-name {
+  left: 9px;
+  top: 0;
+  transform: translateY(-50%);
+}
+
+.film-map-label-left .film-map-name {
+  right: 9px;
+  top: 0;
+  transform: translateY(-50%);
+}
+
+.film-map-label-top .film-map-name {
+  bottom: 9px;
+  left: 0;
+  transform: translateX(-50%);
+}
+
+.film-map-label-bottom .film-map-name {
+  top: 9px;
+  left: 0;
+  transform: translateX(-50%);
+}
+
+.film-map-box {
+  position: absolute;
+  border: 1px solid var(--map-label);
+  border-radius: 3px;
+
+  .film-map-name {
+    bottom: calc(100% + 5px);
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+// --- What was shown there, while the pointer is on the place ---
+.film-map-tip {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  pointer-events: none; // so that it does not cover the next place
+  bottom: 12px;
+  left: 0;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 15rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--map-line);
+  border-radius: 8px;
+  background: var(--map-ground);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--map-strong);
+
+  > span {
+    display: block;
+  }
+}
+
+.film-map-pin-start .film-map-tip {
+  left: -12px;
+  transform: none;
+}
+
+.film-map-pin-end .film-map-tip {
+  left: auto;
+  right: -12px;
+  transform: none;
+}
+
+@media (hover: hover) {
+  // A larger target than the point itself
+  .film-map-pin::after {
+    content: "";
+    position: absolute;
+    inset: -11px;
+  }
+
+  .film-map-pin:hover .film-map-tip {
+    display: block;
+  }
+}
+
+// --- The same places as a list ---
+.film-map-list {
+  margin: 1.5rem 0 0;
+  border-bottom: 1px solid var(--map-line);
+
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+    border-top: 1px solid var(--map-line);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--map-strong);
+    list-style: none;
+    cursor: pointer;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    // An arrow that points down, and up while the list is open
+    &::after {
+      content: "";
+      width: 7px;
+      height: 7px;
+      margin: -4px 4px 0 0;
+      border: solid var(--map-label);
+      border-width: 0 1.5px 1.5px 0;
+      transform: rotate(45deg);
+    }
+  }
+
+  &[open] summary::after {
+    margin-top: 4px;
+    transform: rotate(-135deg);
+  }
+
+  dl {
+    margin: 0;
+  }
+
+  dl > div {
+    display: grid;
+    grid-template-columns: 4rem minmax(0, 1fr);
+    padding: 0.8rem 0;
+    border-top: 1px solid var(--map-line);
+  }
+
+  dt {
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--map-strong);
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0;
+    padding: 0;
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+
+  li strong {
+    display: block;
+    font-weight: 500;
+    color: var(--map-strong);
+  }
+
+  li span {
+    font-size: 0.8125rem;
+    color: var(--map-label);
+  }
+}
+
+@media (max-width: 600px) {
+  .film-map-numbers {
+    gap: 0 1.5rem;
+  }
+
+  .film-map-name {
+    font-size: 0.625rem;
+  }
+
+  .film-map-pin::before {
+    top: -3.5px;
+    left: -3.5px;
+    width: 7px;
+    height: 7px;
+  }
+
+  .film-map-list dl > div {
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+  }
+
+  .film-map-list ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -74,6 +74,7 @@ const config: QuartzConfig = {
       Plugin.Latex({ renderEngine: "katex" }),
       // After Description, so that video titles stay out of the page text
       Plugin.LiteYouTube(),
+      Plugin.FilmMap(),
     ],
     filters: [Plugin.RemoveDrafts()],
     emitters: [

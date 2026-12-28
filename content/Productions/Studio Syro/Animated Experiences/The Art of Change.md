@@ -1,6 +1,7 @@
 ---
 title: "The Art of Change"
 description: "The Art of Change is a 10-minute VR film by Studio Syro and DROELOE, painted and animated in Quill. Watch it in the browser or in a VR headset. Peter Ariet produced it and spatialized its audio."
+socialImage: images/share/the-art-of-change.jpg
 tags:
   - VR
   - Animation
@@ -37,7 +38,25 @@ The film began as DROELOE's concept album of the same name. Vincent Rooijers (DR
 
 ## My role
 
-I produced the film with Megan Holland, and I spatialized its audio. The soundtrack has 13 layers, and 12 of them are placed at positions in the scene, so the sound comes from the part of the world it belongs to when the viewer turns or moves.
+### Production and creative development
+
+I produced the film with Megan Holland, and I worked closely with its two directors, Vincent Rooijers (DROELOE) and Simone Fougnier (Funilab). Vincent was telling a story through the album, and Simone was building the visual language of its world.
+
+My part was to bring the two of them together on one film. I took their conversations and ideas, expanded on them creatively, and helped to shape the story that runs through the whole film, so that Vincent's album and Simone's images tell it together.
+
+### Festivals and distribution
+
+I also organized the festival run and worked on the distribution of the film with Diversion, an XR distributor in Paris. The film had its world premiere in competition at Venice Immersive in 2024. By the end of 2026, it had been shown at festivals and cultural venues in 16 countries. Since December 2026, the full film is free to watch in a web browser or a VR headset, and there is a 360 version on YouTube and Meta Quest.
+
+### Audio spatialization
+
+I placed the sound of the film in space. The soundtrack has 13 layers, and 12 of them are placed at positions in the scene, so the sound comes from the part of the world it belongs to when the viewer turns or moves.
+
+## Screenings
+
+The map shows the places where the film was presented between 2024 and 2026. [Diversion](https://diversionxr.com/en/catalogue/3455/) distributes the film.
+
+<div data-film-map="the-art-of-change"></div>
 
 ## Trailer
 
