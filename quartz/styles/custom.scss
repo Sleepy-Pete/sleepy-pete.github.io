@@ -1175,7 +1175,7 @@ article iframe.film-embed {
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
 }
 
-// --- Click-to-load YouTube posters (see components/scripts/ytlite.inline.ts) ---
+// --- Click-to-load YouTube posters (see plugins/transformers/youtube.ts) ---
 .yt-lite {
   position: relative;
   width: 100%;

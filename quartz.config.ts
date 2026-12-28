@@ -72,6 +72,8 @@ const config: QuartzConfig = {
       Plugin.CrawlLinks({ markdownLinkResolution: "absolute" }),
       Plugin.Description(),
       Plugin.Latex({ renderEngine: "katex" }),
+      // After Description, so that video titles stay out of the page text
+      Plugin.LiteYouTube(),
     ],
     filters: [Plugin.RemoveDrafts()],
     emitters: [
