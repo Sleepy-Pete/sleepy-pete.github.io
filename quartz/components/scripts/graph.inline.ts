@@ -68,7 +68,24 @@ type TweenNode = {
   stop: () => void
 }
 
-async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
+type GraphHandle = {
+  /** Draw again after a pause. Does nothing while the graph is already drawing. */
+  resume: () => void
+  destroy: () => void
+}
+
+type RenderOptions = {
+  /** The graph draws only while this is true. Call resume() when it becomes true again. */
+  isShown?: () => boolean
+  /** Steps of the layout to calculate before the first picture */
+  settledSteps?: number
+}
+
+async function renderGraph(
+  graph: HTMLElement,
+  fullSlug: FullSlug,
+  { isShown = () => true, settledSteps = 0 }: RenderOptions = {},
+): Promise<GraphHandle> {
   const slug = simplifySlug(fullSlug)
   const visited = getVisited()
   removeAllChildren(graph)
@@ -173,6 +190,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
 
   const radius = (Math.min(width, height) / 2) * 0.8
   if (enableRadial) simulation.force("radial", forceRadial(radius).strength(0.2))
+  if (settledSteps > 0) simulation.tick(settledSteps)
 
   // precompute style prop strings as pixi doesn't support css variables
   const cssVars = [
@@ -555,8 +573,13 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   }
 
   let stopAnimation = false
+  let paused = false
   function animate(time: number) {
     if (stopAnimation) return
+    if (!isShown()) {
+      paused = true
+      return
+    }
 
     // Only rotate when not dragging
     if (!dragging) {
@@ -627,21 +650,93 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   }
 
   requestAnimationFrame(animate)
+  return {
+    resume() {
+      if (!paused) return
+      paused = false
+      requestAnimationFrame(animate)
+    },
+    destroy() {
+      stopAnimation = true
+      simulation.stop()
+      app.destroy()
+    },
+  }
+}
+
+// The side panels are hidden until the pointer reaches them (reader mode on,
+// see styles/readermode.scss). On a phone they are part of the page.
+const hoverPanels = window.matchMedia("(min-width: 800px)")
+
+function isPanelVisible(panel: HTMLElement | null): boolean {
+  if (!panel || !hoverPanels.matches) return true
+  if (document.documentElement.getAttribute("reader-mode") !== "on") return true
+  // The second test covers the moment in which the panel fades out
+  return panel.matches(":hover") || getComputedStyle(panel).opacity !== "0"
+}
+
+/**
+ * Builds the graph of a page when it is seen for the first time, and draws it
+ * only while it is seen. A hidden graph kept the browser busy all the time.
+ */
+function mountLocalGraph(container: HTMLElement, slug: FullSlug): () => void {
+  const panel = container.closest<HTMLElement>(".sidebar")
+  const events = new AbortController()
+  let inView = false
+  let building = false
+  let graph: GraphHandle | undefined
+  let mountedAt = performance.now()
+
+  const isShown = () => inView && isPanelVisible(panel)
+
+  const show = async () => {
+    if (events.signal.aborted || building || !isShown()) return
+    if (graph) {
+      graph.resume()
+      return
+    }
+
+    building = true
+    // As far as the layout would be if it had started with the page, at 60 steps a second
+    const settledSteps = Math.min(300, Math.floor((performance.now() - mountedAt) / 17))
+    const built = await renderGraph(container, slug, { isShown, settledSteps })
+    building = false
+    if (events.signal.aborted) built.destroy()
+    else graph = built
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      inView = entries[entries.length - 1].isIntersecting
+      void show()
+    },
+    { rootMargin: "200px" },
+  )
+  observer.observe(container)
+
+  const { signal } = events
+  panel?.addEventListener("pointerenter", show, { signal })
+  document.addEventListener("readermodechange", show, { signal })
+  hoverPanels.addEventListener("change", show, { signal })
+  document.addEventListener(
+    "themechange",
+    () => {
+      graph?.destroy()
+      graph = undefined
+      mountedAt = performance.now()
+      void show()
+    },
+    { signal },
+  )
+
   return () => {
-    stopAnimation = true
-    app.destroy()
+    events.abort()
+    observer.disconnect()
+    graph?.destroy()
   }
 }
 
-let localGraphCleanups: (() => void)[] = []
 let globalGraphCleanups: (() => void)[] = []
-
-function cleanupLocalGraphs() {
-  for (const cleanup of localGraphCleanups) {
-    cleanup()
-  }
-  localGraphCleanups = []
-}
 
 function cleanupGlobalGraphs() {
   for (const cleanup of globalGraphCleanups) {
@@ -650,27 +745,13 @@ function cleanupGlobalGraphs() {
   globalGraphCleanups = []
 }
 
-document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
+document.addEventListener("nav", (e: CustomEventMap["nav"]) => {
   const slug = e.detail.url
   addToVisited(simplifySlug(slug))
 
-  async function renderLocalGraph() {
-    cleanupLocalGraphs()
-    const localGraphContainers = document.getElementsByClassName("graph-container")
-    for (const container of localGraphContainers) {
-      localGraphCleanups.push(await renderGraph(container as HTMLElement, slug))
-    }
+  for (const container of document.querySelectorAll<HTMLElement>(".graph-container")) {
+    window.addCleanup(mountLocalGraph(container, slug))
   }
-
-  await renderLocalGraph()
-  const handleThemeChange = () => {
-    void renderLocalGraph()
-  }
-
-  document.addEventListener("themechange", handleThemeChange)
-  window.addCleanup(() => {
-    document.removeEventListener("themechange", handleThemeChange)
-  })
 
   const containers = [...document.getElementsByClassName("global-graph-outer")] as HTMLElement[]
   async function renderGlobalGraph() {
@@ -685,7 +766,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
       const graphContainer = container.querySelector(".global-graph-container") as HTMLElement
       registerEscapeHandler(container, hideGlobalGraph)
       if (graphContainer) {
-        globalGraphCleanups.push(await renderGraph(graphContainer, slug))
+        globalGraphCleanups.push((await renderGraph(graphContainer, slug)).destroy)
       }
     }
   }
@@ -716,7 +797,6 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
   document.addEventListener("keydown", shortcutHandler)
   window.addCleanup(() => {
     document.removeEventListener("keydown", shortcutHandler)
-    cleanupLocalGraphs()
     cleanupGlobalGraphs()
   })
 })
