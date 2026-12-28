@@ -40,6 +40,7 @@ export const sharedPageComponents: SharedLayout = {
     }),
     Component.LiteYouTube(),
     Component.Lightbox(),
+    Component.Opening(),
     Component.Blog(),
   ],
   footer: Component.Footer({

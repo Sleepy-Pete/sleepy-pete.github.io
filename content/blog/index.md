@@ -1,6 +1,7 @@
 ---
 title: Blog
 description: "A timeline of releases, festivals, talks and roles by Peter Ariet, producer and technical artist."
+socialImage: images/share/soda-island.jpg
 hideListing: true
 blogView: list
 # One entry per milestone, in any order. The page sorts them.
@@ -38,6 +39,7 @@ milestones:
     note: A free-to-play multiplayer kayak racing world.
     link: https://horizon.meta.com/world/26484470594548258/
     image: /static/images/thumbs/river-rush.jpg
+    home: false
   - date: "2025-08-11"
     kind: Talk
     title: Creating a Universe from Scratch at SIGGRAPH 2025

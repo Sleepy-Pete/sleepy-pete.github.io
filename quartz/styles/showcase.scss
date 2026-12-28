@@ -1,5 +1,5 @@
 // ============================================
-// Showcase: the homepage layout (`cssclasses: [showcase]` in the frontmatter)
+// Showcase: the layout of the homepage and of Productions (`cssclasses: [showcase]`)
 // ============================================
 // Large pictures of the work first, short text second. Sizes and spacing follow
 // apple.com; the feature panel and the wall of work follow echeng.com.
@@ -102,6 +102,162 @@ body:has(article.showcase) .blog[data-view="latest"] {
   }
 }
 
+// --- Wall of work: the picture is the card ---
+// Used on the homepage, on Productions and on the Studio Syro page.
+article .tiles {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+article .tiles > a.tile {
+  position: relative;
+  grid-column: span 2;
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 4 / 3;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #1d1d1f;
+  color: #fff;
+  font-weight: 400;
+  text-decoration: none;
+  isolation: isolate;
+
+  &.wide {
+    grid-column: span 4;
+    aspect-ratio: auto;
+  }
+
+  &.half {
+    grid-column: span 3;
+    aspect-ratio: 16 / 9;
+  }
+
+  &.tall {
+    aspect-ratio: 4 / 5;
+  }
+
+  img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.86),
+      rgba(0, 0, 0, 0.6) 26%,
+      transparent 62%
+    );
+  }
+
+  &:hover {
+    opacity: 1;
+  }
+
+  &:hover img {
+    transform: scale(1.03);
+  }
+
+  // For a pale picture: dark text in the sky, and no shade over the picture
+  &.pale {
+    align-items: flex-start;
+
+    &::after {
+      display: none;
+    }
+
+    .tile-text strong,
+    .tile-text span {
+      color: #1d1d1f;
+    }
+  }
+}
+
+article .tiles .tile-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1.25rem 1.375rem;
+
+  span {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: #f5f5f7;
+  }
+
+  strong {
+    font-size: 1.3125rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    color: #fff;
+  }
+}
+
+article .tiles > .wide .tile-text strong {
+  font-size: clamp(1.3125rem, 1rem + 1.5cqi, 2rem);
+}
+
+article .tiles .external-icon {
+  display: none;
+}
+
+// In the text column of a normal page there is room for two tiles in a row
+@mixin tiles-in-pairs {
+  gap: 0.875rem;
+
+  > a.tile {
+    grid-column: span 3;
+
+    &.wide,
+    &.half,
+    &.tall {
+      grid-column: 1 / -1;
+      aspect-ratio: 16 / 10;
+    }
+  }
+}
+
+@mixin tiles-in-one-column {
+  > a.tile {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 10;
+  }
+}
+
+article:not(.showcase) .tiles {
+  margin: 1.25rem 0 2rem;
+  @include tiles-in-pairs;
+
+  @media (max-width: 560px) {
+    @include tiles-in-one-column;
+  }
+}
+
+// The opening starts directly under the menu
+body:has(article.showcase .opening) {
+  .page-header {
+    display: none;
+  }
+
+  .page > #quartz-body .center {
+    padding-top: 0;
+  }
+}
+
 article.showcase {
   container-type: inline-size;
 
@@ -120,8 +276,13 @@ article.showcase {
     line-height: 1.1;
   }
 
-  section {
+  section,
+  > h2 {
     margin-top: clamp(3.5rem, 8cqi, 6rem);
+  }
+
+  > h2 {
+    margin-bottom: 1rem;
   }
 
   .section-head {
@@ -147,7 +308,224 @@ article.showcase {
     display: none;
   }
 
-  // --- Name and role ---
+  // --- Opening: the titles take turns across the full screen, with the name on them ---
+  // components/scripts/opening.inline.ts adds the row of names (.opening-row).
+  .opening {
+    --turn: 6s; // how long each title stays
+    --fade: 1.2s;
+    --side: max(1.75rem, (100% - 1120px) / 2);
+
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    width: 100%;
+    min-height: min(80vh, 820px);
+    overflow: hidden;
+    background: #111113;
+    color: #fff;
+
+    // The shade that keeps the text readable on a pale picture
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.84),
+        rgba(0, 0, 0, 0.56) 30%,
+        transparent 64%
+      );
+    }
+
+    button {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+  }
+
+  // The next picture fades in over the last one, which leaves after the fade
+  .opening-title {
+    picture {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: #000;
+      opacity: 0;
+      transition: opacity 0s var(--fade);
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 40%;
+    }
+
+    > a {
+      position: absolute;
+      right: var(--side);
+      bottom: 6.5rem;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      width: 23.5rem;
+      white-space: nowrap;
+      background: none;
+      color: #fff;
+      font-weight: 400;
+      text-decoration: none;
+      visibility: hidden;
+      opacity: 0;
+      transition:
+        opacity 0.3s,
+        visibility 0s 0.3s;
+    }
+
+    strong {
+      color: #fff;
+      font-size: clamp(1.25rem, 1.05rem + 1cqi, 1.75rem);
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+    }
+
+    > a:hover strong {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.2em;
+    }
+
+    span {
+      font-size: 0.9375rem;
+      line-height: 1.4;
+      color: #f5f5f7;
+    }
+
+    &.on picture {
+      z-index: 1;
+      opacity: 1;
+      transition: opacity var(--fade);
+    }
+
+    &.on > a {
+      visibility: visible;
+      opacity: 1;
+      transition: opacity 0.6s 0.4s;
+    }
+  }
+
+  .opening-text {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    padding: 0 var(--side) 1.25rem;
+
+    h1 {
+      font-size: clamp(2.75rem, 1.7rem + 4.6cqi, 5rem);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.05;
+      color: inherit;
+    }
+
+    .role {
+      color: #f5f5f7;
+    }
+  }
+
+  .opening-row {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+
+    button {
+      flex: 1 1 0;
+      min-height: 44px;
+      font-size: 0.8125rem;
+      line-height: 1.3;
+      text-align: left;
+      color: #d2d2d7;
+    }
+
+    button:hover,
+    .on {
+      color: #fff;
+    }
+
+    .on {
+      font-weight: 600;
+    }
+
+    // The line above a name, and its filling
+    i {
+      display: block;
+      height: 2px;
+      margin-bottom: 0.625rem;
+      background: linear-gradient(#fff, #fff) no-repeat rgba(255, 255, 255, 0.35);
+      background-size: 0 100%;
+    }
+
+    .on i {
+      animation: opening-turn var(--turn) linear forwards;
+    }
+
+    .opening-pause {
+      flex: 0 0 44px;
+      display: grid;
+      place-items: center;
+
+      &::before {
+        content: "";
+        box-sizing: border-box;
+        width: 10px;
+        height: 12px;
+        border: solid currentColor;
+        border-width: 0 3px;
+      }
+    }
+  }
+
+  // Waiting: the pointer is on a title, the keyboard is in the opening, or it is out of view
+  .opening:is(.away, :has(a:hover, :focus-visible)) .opening-row i {
+    animation-play-state: paused;
+  }
+
+  .opening.paused {
+    .opening-row .on i {
+      animation: none;
+      background-size: 100% 100%;
+    }
+
+    .opening-pause::before {
+      border-width: 6px 0 6px 10px;
+      border-color: transparent transparent transparent currentColor;
+    }
+  }
+
+  // The sentence under the opening
+  .opening + .intro-text {
+    max-width: 46rem;
+    margin-top: 2rem;
+    font-size: clamp(1.1875rem, 1rem + 1cqi, 1.5rem);
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    color: var(--darkgray);
+  }
+
+  // --- Name and sentence side by side, at the top of Productions ---
   .intro {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
@@ -163,17 +541,17 @@ article.showcase {
     }
   }
 
+  .intro-text {
+    font-size: 1.0625rem;
+    line-height: 1.5;
+    color: var(--darkgray);
+  }
+
   .role {
     margin-top: 0.25rem;
     font-size: clamp(1.1875rem, 1rem + 1cqi, 1.625rem);
     line-height: 1.25;
     color: var(--gray);
-  }
-
-  .intro-text {
-    font-size: 1.0625rem;
-    line-height: 1.5;
-    color: var(--darkgray);
   }
 
   .links {
@@ -236,112 +614,6 @@ article.showcase {
       font-size: 0.875rem;
       color: #a1a1a6;
     }
-  }
-
-  // --- Wall of work: the picture is the card ---
-  .tiles {
-    display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 1.25rem;
-  }
-
-  a.tile {
-    position: relative;
-    grid-column: span 2;
-    display: flex;
-    align-items: flex-end;
-    aspect-ratio: 4 / 3;
-    border-radius: 20px;
-    overflow: hidden;
-    background: #1d1d1f;
-    color: #fff;
-    font-weight: 400;
-    text-decoration: none;
-    isolation: isolate;
-
-    &.wide {
-      grid-column: span 4;
-      aspect-ratio: auto;
-    }
-
-    &.half {
-      grid-column: span 3;
-      aspect-ratio: 16 / 9;
-    }
-
-    &.tall {
-      aspect-ratio: 4 / 5;
-    }
-
-    img {
-      position: absolute;
-      inset: 0;
-      z-index: -2;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
-    }
-
-    &::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background: linear-gradient(
-        to top,
-        rgba(0, 0, 0, 0.86),
-        rgba(0, 0, 0, 0.6) 26%,
-        transparent 62%
-      );
-    }
-
-    &:hover {
-      opacity: 1;
-    }
-
-    &:hover img {
-      transform: scale(1.03);
-    }
-
-    // For a pale picture: dark text in the sky, and no shade over the picture
-    &.pale {
-      align-items: flex-start;
-
-      &::after {
-        display: none;
-      }
-
-      .tile-text strong,
-      .tile-text span {
-        color: #1d1d1f;
-      }
-    }
-  }
-
-  .tile-text {
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
-    padding: 1.25rem 1.375rem;
-
-    span {
-      font-size: 0.875rem;
-      line-height: 1.4;
-      color: #f5f5f7;
-    }
-
-    strong {
-      font-size: 1.3125rem;
-      font-weight: 600;
-      letter-spacing: -0.015em;
-      line-height: 1.2;
-      color: #fff;
-    }
-  }
-
-  .wide .tile-text strong {
-    font-size: clamp(1.3125rem, 1rem + 1.5cqi, 2rem);
   }
 
   // --- Row of episodes that scrolls sideways ---
@@ -458,19 +730,56 @@ article.showcase {
       padding: 1.5rem;
     }
 
-    .tiles {
-      gap: 0.875rem;
+    // The title stands under the name, and the row shows only its lines
+    .opening {
+      --side: 1rem;
+
+      min-height: 78svh;
+
+      &::after {
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.88),
+          rgba(0, 0, 0, 0.6) 42%,
+          transparent 76%
+        );
+      }
     }
 
-    a.tile {
-      grid-column: span 3;
+    .opening-title > a {
+      left: var(--side);
+      bottom: 4rem;
+      width: auto;
 
-      &.wide,
-      &.half,
-      &.tall {
-        grid-column: 1 / -1;
-        aspect-ratio: 16 / 10;
+      span {
+        font-size: min(0.9375rem, 4.6cqi);
       }
+    }
+
+    .opening-text {
+      padding-bottom: 0.5rem;
+    }
+
+    .opening-row {
+      gap: 0.375rem;
+      margin-top: 6.25rem;
+      align-items: center;
+
+      span {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+
+      i {
+        margin: 0;
+      }
+    }
+
+    .tiles {
+      @include tiles-in-pairs;
     }
 
     .about {
@@ -495,15 +804,60 @@ article.showcase {
       border-radius: 20px;
     }
 
-    a.tile {
-      grid-column: 1 / -1;
-      aspect-ratio: 16 / 10;
+    .tiles {
+      @include tiles-in-one-column;
     }
   }
 }
 
+@keyframes opening-turn {
+  to {
+    background-size: 100% 100%;
+  }
+}
+
+// The opening reaches both screen edges while the panels are hidden.
+// It lets the pointer through, so that the panels under it still open.
+@media (max-width: 800px) {
+  article.showcase .opening {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+  }
+
+  // A picture with lettering in it: the full width, so that no letter is cut off
+  article.showcase .opening-title.lettering img {
+    height: auto;
+    mask: linear-gradient(#000 75%, transparent);
+  }
+}
+
+@media (min-width: 800px) {
+  :root[reader-mode="on"] article.showcase .opening {
+    --side: max(3rem, (100% - 1120px) / 2);
+
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    pointer-events: none;
+
+    a,
+    button {
+      pointer-events: auto;
+    }
+  }
+
+  :root:not([reader-mode="on"]) article.showcase .opening {
+    border-radius: 28px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  article.showcase a.tile img {
-    transition: none;
+  article .tiles > a.tile img,
+  article.showcase .opening-title :is(picture, a) {
+    transition: none !important;
+  }
+
+  // Nothing moves by itself, so there is nothing to pause
+  article.showcase .opening-row .opening-pause {
+    display: none;
   }
 }

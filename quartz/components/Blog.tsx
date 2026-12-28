@@ -10,6 +10,7 @@ import script from "./scripts/blog.inline"
 // - A post is any file in content/blog/ with `date`, `kind` and `description`,
 //   and `image` as a path under /static/ (it is also the picture for shared links).
 // - A milestone is an entry under `milestones:` in content/blog/index.md.
+// - `home: false` keeps a milestone out of the homepage.
 // `date` is as exact as it is known: "2024", "2024-09" or "2024-09-16".
 // The pattern comes from the Journal page of studiosyro.com.
 
@@ -20,6 +21,7 @@ interface Entry {
   note?: string
   link?: string
   image?: string
+  home?: boolean
   isPost?: boolean
 }
 
@@ -99,7 +101,7 @@ export default (() => {
           </div>
           <ol>
             {entries
-              .filter((entry) => entry.image)
+              .filter((entry) => entry.image && entry.home !== false)
               .slice(0, LATEST)
               .map((entry) =>
                 row(entry, `${dayLabel(entry.date)} ${entry.date.slice(0, 4)}`.trim()),

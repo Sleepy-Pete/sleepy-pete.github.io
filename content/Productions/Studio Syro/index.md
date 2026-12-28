@@ -1,5 +1,7 @@
 ---
 title: Studio Syro
+description: "Studio Syro is an independent studio for VR animation and mixed reality. Peter Ariet has been Lead Producer since 2020, on titles such as Tales From Soda Island and Spatial Mailbox."
+socialImage: images/share/soda-island.jpg
 tags:
   - VR
   - Animation
@@ -34,19 +36,10 @@ As Lead Producer, I:
 
 Studio Syro's VR animated projects are hand-painted entirely in Quill.
 
-<div class="card-grid">
-  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island">
-    <img src="/static/images/work/bakery.jpg" alt="Tales From Soda Island" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">Tales From Soda Island</span><span class="card-meta">Seven-episode VR animated series made in Quill and sponsored by Meta. 5 million+ views.</span></div>
-  </a>
-  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/The-Art-of-Change">
-    <img src="/static/images/optimized/artofchange/promoposter.jpg" alt="The Art of Change" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro with DROELOE</span><span class="card-title">The Art of Change</span><span class="card-meta">VR album experience. Venice 2024 and SXSW 2025 selections.</span></div>
-  </a>
-  <a class="project-card" href="/Productions/Studio-Syro/Animated-Experiences/Reimagined-Volume-I---Nyssa">
-    <img src="/static/images/nyssa/nyssa-hero.jpg" alt="Reimagined Volume I: Nyssa" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro with Very Cavaliere Productions</span><span class="card-title">Reimagined Volume I: Nyssa</span><span class="card-meta">15-minute VR short film on Meta Quest TV. Venice 2022 and SIGGRAPH 2023 selections.</span></div>
-  </a>
+<div class="tiles">
+  <a class="tile wide pale" href="/Productions/Studio-Syro/Animated-Experiences/Tales-From-Soda-Island/"><img src="/static/images/home/soda-island.jpg" alt="Soda Island in a calm sea under pink clouds" loading="lazy" /><div class="tile-text"><span>Studio Syro for Meta</span><strong>Tales From Soda Island</strong><span>Seven-episode VR animated series with 5 million+ views</span></div></a>
+  <a class="tile" href="/Productions/Studio-Syro/Animated-Experiences/The-Art-of-Change"><img src="/static/images/home/art-of-change.jpg" alt="A glowing yellow sun in a field of painted planets" loading="lazy" /><div class="tile-text"><span>Studio Syro with DROELOE</span><strong>The Art of Change</strong><span>10-minute VR music film, now online</span></div></a>
+  <a class="tile" href="/Productions/Studio-Syro/Animated-Experiences/Reimagined-Volume-I---Nyssa"><img src="/static/images/home/nyssa.jpg" alt="Nyssa" loading="lazy" /><div class="tile-text"><span>Studio Syro with Very Cavaliere Productions</span><strong>Reimagined Volume I: Nyssa</strong><span>15-minute VR short film</span></div></a>
 </div>
 
 ## Interactive experiences
@@ -55,24 +48,16 @@ Studio Syro's interactive projects are built around mixed reality and hand track
 
 **[[Productions/Studio Syro/Mixed Reality|Learn more about Mixed Reality →]]**
 
-<div class="card-grid">
-  <a class="project-card" href="/Productions/Studio-Syro/Interactive-Experiences/Spatial-Mailbox">
-    <img src="/static/images/optimized/work/SpatialMailbox_Thumbnail.jpg" alt="Spatial Mailbox" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">Spatial Mailbox</span><span class="card-meta">Hand-tracked VR letter app. Launched on Meta Quest in May 2026.</span></div>
-  </a>
-  <a class="project-card" href="/Productions/Studio-Syro/Interactive-Experiences/PondQuest">
-    <img src="/static/images/optimized/work/PondQuest_Thumbnail.jpg" alt="PondQuest" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro for Meta</span><span class="card-title">PondQuest</span><span class="card-meta">Mixed reality platformer played with hand tracking. Early Access on Meta Quest.</span></div>
-  </a>
+<div class="tiles">
+  <a class="tile wide" href="/Productions/Studio-Syro/Interactive-Experiences/Spatial-Mailbox"><img src="/static/images/home/spatial-mailbox.jpg" alt="Spatial Mailbox" loading="lazy" /><div class="tile-text"><span>Studio Syro for Meta</span><strong>Spatial Mailbox</strong><span>Hand-tracked VR letter app</span></div></a>
+  <a class="tile" href="/Productions/Studio-Syro/Interactive-Experiences/PondQuest"><img src="/static/images/home/pondquest.jpg" alt="A small frog on a lily pad in a dark pond" loading="lazy" /><div class="tile-text"><span>Studio Syro for Meta</span><strong>PondQuest</strong><span>Mixed reality platformer</span></div></a>
+  <a class="tile" href="https://horizon.meta.com/world/26484470594548258/"><img src="/static/images/home/river-rush.jpg" alt="A river between red canyon rocks" loading="lazy" /><div class="tile-text"><span>Studio Syro on Meta Horizon Worlds</span><strong>River Rush</strong><span>Free-to-play multiplayer kayak racing</span></div></a>
 </div>
 
 ## Technical art
 
-<div class="card-grid">
-  <a class="project-card" href="/Productions/Studio-Syro/Technical-Art-Reel-2024">
-    <img src="/static/images/optimized/work/Audio_BTS.jpg" alt="Technical Art Reel 2024" loading="lazy" />
-    <div class="card-body"><span class="card-kicker">Studio Syro</span><span class="card-title">Technical Art Reel 2024</span><span class="card-meta">Shader, pipeline, and spatial audio work across the Studio Syro titles.</span></div>
-  </a>
+<div class="tiles">
+  <a class="tile wide" href="/Productions/Studio-Syro/Technical-Art-Reel-2024"><img src="/static/images/home/technical-art.jpg" alt="An audio session and an editor window inside a painted VR scene" loading="lazy" /><div class="tile-text"><span>Studio Syro</span><strong>Technical Art Reel</strong><span>Technical art direction and pipeline development</span></div></a>
 </div>
 
 ## Recognition
